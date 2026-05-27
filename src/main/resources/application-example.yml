@@ -46,10 +46,10 @@ search:
   service:
     url: http://localhost:8082
 
-# Python Script Path
-python:
-  script:
-    path: src/main/resources/python
+# Data Processor Service URL (Python microservice for process_classes / process_course)
+data:
+  processor:
+    url: http://localhost:5002
 
 # Logging (optional)
 logging:
