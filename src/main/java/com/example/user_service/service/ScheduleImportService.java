@@ -16,6 +16,8 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
+import java.util.ArrayList;
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
@@ -24,8 +26,14 @@ public class ScheduleImportService {
     private final PythonScriptService pythonScriptService;
     private final ScheduleRepository scheduleRepository;
     private final SemesterRepository semesterRepository;
+    private final ClassSyncService classSyncService;
 
-    @Transactional
+    /**
+     * Replaces the MySQL {@code schedules} table with the uploaded timetable, then replaces the
+     * Scheduling Service's class collection with the same rows. If the sync fails, the MySQL
+     * changes are rolled back so both stores keep the previous timetable.
+     */
+    @Transactional(rollbackFor = Exception.class)
     public int importSchedule(MultipartFile file) throws Exception {
         // Get original file extension
         String originalFilename = file.getOriginalFilename();
@@ -47,7 +55,7 @@ public class ScheduleImportService {
         scheduleRepository.deleteAll();
 
         // Read processed CSV and save to database
-        int count = 0;
+        List<Schedule> saved = new ArrayList<>();
         try (InputStreamReader reader = new InputStreamReader(
                 new FileInputStream(tempOutput.toFile()), StandardCharsets.UTF_8);
              CSVParser csvParser = new CSVParser(reader, 
@@ -72,8 +80,7 @@ public class ScheduleImportService {
                 schedule.setWeeks(getRecordValue(record, "Tuần học"));
                 schedule.setCapacity(parseInteger(getRecordValue(record, "Sỉ số")));
                 
-                scheduleRepository.save(schedule);
-                count++;
+                saved.add(scheduleRepository.save(schedule));
             }
         }
 
@@ -81,7 +88,10 @@ public class ScheduleImportService {
         Files.deleteIfExists(tempInput);
         Files.deleteIfExists(tempOutput);
 
-        return count;
+        // Keep the Scheduling Service (MongoDB ly_courses) in sync; throws → rollback
+        classSyncService.sync(saved);
+
+        return saved.size();
     }
 
     private String getRecordValue(CSVRecord record, String columnName) {
