@@ -8,7 +8,7 @@ import org.springframework.web.client.RestTemplate;
 @Configuration
 public class RestClientConfig {
 
-    /** RestTemplate dùng chung để gọi Search Service và data-processor (có RequestIdInterceptor từ builder). */
+    /** RestTemplate dùng chung để gọi Search Service (có RequestIdInterceptor từ builder). */
     @Bean
     public RestTemplate restTemplate(RestTemplateBuilder builder) {
         return builder.build();

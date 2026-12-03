@@ -1,0 +1,749 @@
+Tên học phần,Lớp,Ngôn ngữ,Chuyên ngành,Lớp theo học,Chủ đề phụ,Giảng viên,Thứ,Tiết,Khu vực,Số phòng,Tuần học,Sỉ số
+An toàn ứng dụng Web và CSDL,1,Tiếng Việt,,,,ThS.Trần Thanh Liêm,Thứ Bảy,"[1, 2, 3]",K,A107,"23->25,29->38",60
+Automat và ngôn ngữ hình thức,1,Tiếng Việt,,,,ThS.Trần Đình Sơn,Thứ Sáu,"[8, 9]",K,A213,"23->25,28->39",68
+Automat và ngôn ngữ hình thức,2,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Tư,"[3, 4]",K,A313,"24,25,28->39,41",68
+Automat và ngôn ngữ hình thức,3,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Hai,"[1, 2]",K,A113,"23->25,29->40",68
+Automat và ngôn ngữ hình thức,4,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Hai,"[3, 4]",K,A113,"23->25,29->40",68
+Automat và ngôn ngữ hình thức,5,Tiếng Việt,,,,ThS.Trần Đình Sơn,Thứ Sáu,"[6, 7]",K,A213,"23->25,28->39",68
+Automat và ngôn ngữ hình thức,6,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Tư,"[1, 2]",K,A313,"24,25,28->39,41",68
+Automat và ngôn ngữ hình thức,7,Tiếng Việt,,,,ThS.Trần Đình Sơn,Thứ Tư,"[6, 7]",K,A110,"24,25,28->39,41",68
+Automat và ngôn ngữ hình thức,8,Tiếng Việt,,,,ThS.Trần Đình Sơn,Thứ Tư,"[8, 9]",K,A110,"24,25,28->39,41",68
+Automat và ngôn ngữ hình thức,9,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Sáu,"[3, 4]",K,A110,"23->25,28->39",68
+Bảo mật và an toàn hệ thống thông tin,1,Tiếng Việt,,,,ThS.Trần Thanh Liêm,Thứ Sáu,"[1, 2, 3, 4]",K,B306,"18->25,29,30",0
+Bảo mật và an toàn hệ thống thông tin,2,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Hai,"[6, 7, 8]",V,A214,"23->25,29->36,38,39",67
+Bảo mật và an toàn hệ thống thông tin,3,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Sáu,"[1, 2, 3]",V,A303,"23->25,29->38",67
+Bảo mật và an toàn hệ thống thông tin,4,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Sáu,"[6, 7, 8]",V,A301,"23->25,29->38",67
+Bảo mật và an toàn hệ thống thông tin,5,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Ba,"[1, 2, 3]",V,A212,"23->25,29->38",67
+Bảo mật và an toàn hệ thống thông tin,6,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Ba,"[6, 7, 8]",V,A401,"23->25,29->38",67
+Bảo mật và an toàn hệ thống thông tin,7,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Tư,"[6, 7, 8]",V,A401,"24->25,29->39",67
+Bảo mật và An toàn hệ thống thông tin,8,Tiếng Việt,,,,ThS.Trần Thanh Liêm,Thứ Ba,"[6, 7, 8]",V,A402,"23->25,29->38",70
+Biên tập phim kỹ thuật số,1,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Hai,"[1, 2, 3, 4]",V,A210,"23->25,29->36,38",70
+Cấu trúc dữ liệu và giải thuật,1,Tiếng Anh,,,,ThS.Lê Song Toàn,Thứ Sáu,"[1, 2]",K,A101,29->43,65
+Cấu trúc dữ liệu và giải thuật,1,Tiếng Anh,,,,PGS.TS.Nguyễn Thanh Bình,Thứ Hai,"[1, 2]",K,A110,29->43,65
+Cấu trúc dữ liệu và giải thuật,10,Tiếng Anh,,,,TS.Hồ Văn Phi,Thứ Năm,"[1, 2, 3, 4]",K,A205,"29->39,41->44",65
+Cấu trúc dữ liệu và giải thuật,11,Tiếng Việt,,,,TS.Đinh Thị Mỹ Hạnh,Thứ Ba,"[1, 2, 3, 4]",K,A305,29->43,65
+Cấu trúc dữ liệu và giải thuật,12,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Tư,"[1, 2, 3, 4]",K,A303,"29->39,41->44",65
+Cấu trúc dữ liệu và giải thuật,13,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Năm,"[6, 7, 8, 9]",K,A101,"29->39,41->44",65
+Cấu trúc dữ liệu và giải thuật,14,Tiếng Anh,,,,TS.Hồ Văn Phi,Thứ Sáu,"[1, 2, 3, 4]",K,B302,29->43,65
+Cấu trúc dữ liệu và giải thuật,15,Tiếng Anh,,,,TS.Hồ Văn Phi,Thứ Năm,"[6, 7, 8, 9]",K,A103,"29->39,41->44",65
+Cấu trúc dữ liệu và giải thuật,16,Tiếng Việt,,,,ThS.Trần Đình Sơn,Thứ Ba,"[6, 7, 8, 9]",K,A103,29->43,65
+Cấu trúc dữ liệu và giải thuật,2,Tiếng Anh,,,,ThS.Lê Song Toàn,Thứ Sáu,"[3, 4]",K,A101,29->43,65
+Cấu trúc dữ liệu và giải thuật,2,Tiếng Anh,,,,PGS.TS.Nguyễn Thanh Bình,Thứ Hai,"[3, 4]",K,A110,29->43,65
+Cấu trúc dữ liệu và giải thuật,3,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Hai,"[6, 7, 8, 9]",K,A207,29->43,65
+Cấu trúc dữ liệu và giải thuật,4,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Sáu,"[6, 7, 8, 9]",K,B301,29->43,65
+Cấu trúc dữ liệu và giải thuật,5,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Tư,"[6, 7, 8, 9]",K,A305,"29->39,41->44",65
+Cấu trúc dữ liệu và giải thuật,6,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Ba,"[6, 7, 8, 9]",K,A307,29->43,65
+Cấu trúc dữ liệu và giải thuật,7,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Hai,"[1, 2, 3, 4]",K,B304,29->43,65
+Cấu trúc dữ liệu và giải thuật,8,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Hai,"[6, 7, 8, 9]",K,A301,29->43,65
+Cấu trúc dữ liệu và giải thuật,9,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Tư,"[1, 2, 3, 4]",K,A307,"29->39,41->44",65
+Chủ nghĩa xã hội khoa học,1,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Ba,"[1, 2, 3]",K,C205,"18->25,29,30",0
+Chủ nghĩa xã hội khoa học,10,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Năm,"[6, 7]",K,C105,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,11,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Năm,"[8, 9]",K,C105,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,12,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Năm,"[1, 2]",K,C205,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,13,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Năm,"[3, 4]",K,C205,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,14,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Sáu,"[1, 2]",K,C106,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,15,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Sáu,"[3, 4]",K,C106,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,16,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Sáu,"[6, 7]",K,C206,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,17,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Sáu,"[8, 9]",K,C206,"23->25,28->39",70
+Chủ nghĩa xã hội khoa học,18,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Ba,"[6, 7]",K,C206,"23->25,29->40",70
+Chủ nghĩa xã hội khoa học,19,Tiếng Việt,,,,.,Thứ Ba,"[8, 9]",(Chọn),,"23->25,29->40",0
+Chủ nghĩa xã hội khoa học,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Hai,"[1, 2]",K,C106,"23->25,29->36,38->41",70
+Chủ nghĩa xã hội khoa học,3,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Hai,"[3, 4]",K,C106,"23->25,29->36,38->41",70
+Chủ nghĩa xã hội khoa học,4,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Hai,"[6, 7]",K,C105,"23->25,29->36,38->41",70
+Chủ nghĩa xã hội khoa học,5,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Hai,"[8, 9]",K,C105,"23->25,29->36,38->41",69
+Chủ nghĩa xã hội khoa học,6,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Tư,"[1, 2]",K,C105,"24,25,28->39,41",70
+Chủ nghĩa xã hội khoa học,7,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Tư,"[3, 4]",K,C105,"24,25,28->39,41",70
+Chủ nghĩa xã hội khoa học,8,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Tư,"[6, 7]",K,C105,"24,25,28->39,41",70
+Chủ nghĩa xã hội khoa học,9,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Tư,"[8, 9]",K,C105,"24,25,28->39,41",70
+Chương trình dịch,1,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Ba,"[6, 7]",K,A215,"23->25,29->40",65
+Chương trình dịch,2,Tiếng Việt,,,,TS.Lê Tân,Thứ Năm,"[6, 7]",K,A212,"23->25,28->39",65
+Chương trình dịch,3,Tiếng Việt,,,,TS.Lê Tân,Thứ Năm,"[8, 9]",K,A212,"23->25,28->39",65
+Chương trình dịch,4,Tiếng Việt,,,,TS.Lê Tân,Thứ Ba,"[8, 9]",K,A312,"23->25,29->40",65
+Chương trình dịch,5,Tiếng Việt,,,,TS.Lê Tân,Thứ Ba,"[6, 7]",K,A312,"23->25,29->40",65
+Chuyên đề 1,1,Tiếng Việt,BA,EF,Tiền số và công nghệ blockchain,ThS.Lương Thủy Tiên,Thứ Hai,"[1, 2]",K,A215,"23->25,29->40",65
+Chuyên đề 1,2,Tiếng Việt,BA,EL,Mô hình hoá và tối ưu trong Logistics,ThS.Ngô Thị Hiền Trang,Thứ Ba,"[1, 2, 3]",V,A301,"23->25,29->38",65
+Chuyên đề 1,3,Tiếng Việt,BA,EL,Mô hình hoá và tối ưu trong Logistics,ThS.Ngô Thị Hiền Trang,Thứ Năm,"[1, 2, 3]",V,A303,"23->25,29->38",65
+Chuyên đề 1,4,Tiếng Việt,BA,ET,Du lịch Thông minh,ThS.Đào Thị Thu Hường,Thứ Hai,"[1, 2, 3]",V,A301,"23->25,29->38",65
+Chuyên đề 1,5,Tiếng Việt,BA,IM,Tìm hiểu và thực hành các kiến thức quản lý dự án CNTT tại doanh nghiệp,TS.Lê Phước Cửu Long,,[],Chưa xếp phòng,,"23->25,29->40",35
+Chuyên đề 1,,Tiếng Việt,BA,"GBA (BA), BA",AI trong TMĐT,ThS.Võ Văn Đức,Thứ Bảy,"[1, 2, 3]",K,A114,"23->25,28->37",65
+Chuyên đề 1,1,Tiếng Việt,CE,"ES, IC",Thiết bị đo,TS.Phan Thị Lan Anh,Thứ Ba,"[1, 2]",K,A215,"23->25,29->40",30
+Chuyên đề 1,1,Tiếng Anh,IT,GIT,Hệ khuyến nghị,TS.Nguyễn Lương Vương,Thứ Ba,"[1, 2]",K,A111,"23->25,29->40",60
+Chuyên đề 1,10,Tiếng Việt,IT,JIT,Phân tích dữ liệu,TS.Hồ Văn Phi,Thứ Hai,"[1, 2]",K,C205,"23->25,29->40",80
+Chuyên đề 1,11,Tiếng Việt,IT,DA,Luật phối cảnh,ThS.Đặng Đại Việt,Thứ Tư,"[8, 9]",K,A313,"24,25,28->39,41",65
+Chuyên đề 1,2,Tiếng Anh,IT,GIT,Hệ khuyến nghị,TS.Nguyễn Lương Vương,Thứ Ba,"[3, 4]",K,A111,"23->25,29->40",60
+Chuyên đề 1,3,Tiếng Việt,IT,SE,Java web,ThS.Lê Thành Công,Thứ Ba,"[6, 7]",K,A214,"23->25,29->40",67
+Chuyên đề 1,4,Tiếng Việt,IT,SE,Java web,ThS.Lê Thành Công,Thứ Ba,"[8, 9]",K,A214,"23->25,29->40",67
+Chuyên đề 1,5,Tiếng Việt,IT,SE,Java web,ThS.Nguyễn Ngọc Huyền Trân,Thứ Sáu,"[6, 7]",K,A112,"23->25,28->39",67
+Chuyên đề 1,6,Tiếng Việt,IT,SE,Java web,.,Thứ Sáu,"[8, 9]",(Chọn),,"23->25,28->39",0
+Chuyên đề 1,7,Tiếng Việt,IT,SE,Java web,TS.Lý Quỳnh Trân,Thứ Tư,"[1, 2]",K,A212,"24,25,28->39,41",67
+Chuyên đề 1,8,Tiếng Việt,IT,Ite,Java web,TS.Nguyễn Văn  Bình,Thứ Sáu,"[3, 4]",K,A312,"23->25,28->39",67
+Chuyên đề 1,9,Tiếng Việt,IT,Ite,Java web,TS.Nguyễn Văn  Bình,Thứ Sáu,"[1, 2]",K,A312,"23->25,28->39",67
+Chuyên đề 2,1,Tiếng Việt,CE,ES,Gazebo RoS,TS.Trần Trung Tín,Thứ Bảy,"[3, 4]",K,A111,"23->25,28->39",50
+Chuyên đề 2,2,Tiếng Việt,CE,IC,Ngôn ngữ mô tả phần cứng,TS.Dương Ngọc Pháp,Thứ Tư,"[8, 9]",K,A314,"24,25,28->39,41",50
+Chuyên đề 2,1,Tiếng Anh,IT,GIT,UX thực tế,TS.Đinh Thị Đông Phương,Thứ Ba,"[8, 9]",K,A111,"23->25,29->40",71
+Chuyên đề 2,1,Tiếng Việt,IT,,UX thực tế,ThS.Bank Agribank,Thứ Bảy,"[6, 7, 8, 9]",(Chọn),,"23->25,29->40",80
+Chuyên đề 2,10,Tiếng Việt,IT,"DA, MC",Giải phẫu tạo hình,ThS.Nguyễn Trọng Công Thành,Thứ Hai,"[6, 7]",K,A212,"23->25,29->40",60
+Chuyên đề 2,13,Tiếng Việt,IT,NS,Các hệ thống mạng thông tin truyền thông và bảo mật,KS.Nguyễn Văn Bình (KS),Thứ Bảy,"[1, 2, 3]",K,A110,28->39,72
+Chuyên đề 2,14,Tiếng Việt,IT,IR,Gazebo RoS,TS.Trần Trung Tín,Thứ Bảy,"[1, 2]",K,A111,"23->25,28->39",60
+Chuyên đề 2,2,Tiếng Việt,IT,SE,Xe tự hành,TS.Nguyễn Vũ Anh Quang,Thứ Năm,"[8, 9]",K,A111,"23->25,28->39",60
+Chuyên đề 2,3,Tiếng Việt,IT,SE,Xe tự hành,TS.Nguyễn Vũ Anh Quang,Thứ Năm,"[6, 7]",K,A111,"23->25,28->39",60
+Chuyên đề 2,4,Tiếng Việt,IT,SE,Xe tự hành,TS.Vương Công Đạt,Thứ Ba,"[3, 4]",K,A110,"23->25,29->40",60
+Chuyên đề 2,5,Tiếng Việt,IT,SE,Xe tự hành,TS.Vương Công Đạt,Thứ Ba,"[1, 2]",K,A110,"23->25,29->40",60
+Chuyên đề 2,6,Tiếng Việt,IT,Ite,"Low code, No code & Automation",ThS.Nguyễn Anh Tuấn,Thứ Bảy,"[6, 7, 8]",K,A101,"23->25,29->40",70
+Chuyên đề 2,6,Tiếng Việt,IT,Ite,"Low code, No code & Automation",.,,[],(Chọn),,"23->25,29->40",0
+Chuyên đề 2,6,Tiếng Việt,IT,"JIT, KIT",UX thực tế,TS.Đinh Thị Đông Phương,Thứ Ba,"[6, 7]",K,A111,"23->25,29->40",60
+Chuyên đề 2,7,Tiếng Việt,IT,AD,Khoa học dữ liệu trong kinh doanh,ThS.Nguyễn Văn Chức,Thứ Bảy,"[6, 7, 8]",K,A113,28->39,60
+Chuyên đề 2,8,Tiếng Việt,IT,"DA, MC",Giải phẫu tạo hình,ThS.Nguyễn Trọng Công Thành,Thứ Hai,"[3, 4]",K,A312,"23->25,29->40",60
+Chuyên đề 2,9,Tiếng Việt,IT,"DA, MC",Giải phẫu tạo hình,ThS.Nguyễn Trọng Công Thành,Thứ Hai,"[8, 9]",K,A212,"23->25,29->40",60
+Chuyên đề 4,1,Tiếng Việt,CE,,Lập trình ô tô,KS.Trần Viết An,Thứ Bảy,"[1, 2, 3]",K,A112,28->39,60
+Chuyên đề 4,2,Tiếng Việt,CE,,Lập trình ô tô,KS.Trần Viết An,Thứ Bảy,"[6, 7, 8]",K,A112,28->39,60
+Chuyên đề 4,1,Tiếng Việt,IT,JIT,Postgresql advanced,TS.Trần Văn Đại,Thứ Hai,"[6, 7, 8]",K,A315,"18->25,29,30",0
+Chuyên đề 4,10,Tiếng Việt,IT,"DA, MC",Thiết kế hồ sơ cá nhân,ThS.Phan Đăng Thiếu Hiệp,Thứ Sáu,"[8, 9]",K,A113,"23->25,28->39",70
+Chuyên đề 4,11,Tiếng Việt,IT,IR,Lập trình ô tô,KS.Trần Viết An,Thứ Bảy,"[1, 2, 3]",K,A112,28->39,20
+Chuyên đề 4,12,Tiếng Việt,IT,NS,Điều tra số,ThS.Lê Tự Việt Thắng,Thứ Bảy,"[6, 7, 8]",K,A111,28->39,60
+Chuyên đề 4,2,Tiếng Việt,IT,,GIT-SCRUM,TS.Đặng Đại  Thọ,Thứ Năm,"[7, 8, 9]",K,A110,29->39,65
+Chuyên đề 4,3,Tiếng Việt,IT,"SE, AD",Big Data,TS.Nguyễn Sĩ Thìn,Thứ Năm,"[1, 2]",K,A112,"23->25,28->39",65
+Chuyên đề 4,4,Tiếng Việt,IT,SE,Blockchain,ThS.Trương Quốc Tuấn,Thứ Tư,"[3, 4]",K,A114,"24,25,28->39,41",65
+Chuyên đề 4,5,Tiếng Việt,IT,SE,Blockchain,ThS.Trương Quốc Tuấn,Thứ Tư,"[1, 2]",K,A114,"24,25,28->39,41",65
+Chuyên đề 4,6,Tiếng Việt,IT,SE,Blockchain,ThS.Trương Quốc Tuấn,Thứ Sáu,"[3, 4]",K,A114,"23->25,28->39",65
+Chuyên đề 4,7,Tiếng Việt,IT,SE,Blockchain,ThS.Trương Quốc Tuấn,Thứ Sáu,"[1, 2]",K,A114,"23->25,28->39",65
+Chuyên đề 4,8,Tiếng Việt,IT,"SE, AD",Big Data,TS.Nguyễn Sĩ Thìn,Thứ Năm,"[3, 4]",K,A112,"23->25,28->39",65
+Chuyên đề 4,9,Tiếng Việt,IT,"DA, MC",Thiết kế hồ sơ cá nhân,ThS.Phan Đăng Thiếu Hiệp,Thứ Sáu,"[6, 7]",K,A113,"23->25,28->39",65
+Cơ sở dữ liệu tài chính,1,Tiếng Việt,,,,TS.Trần Văn Đại,Thứ Tư,"[6, 7]",K,A313,"24,25,28->39,41",45
+Cơ sở lập trình,1,Tiếng Việt,,,,ThS.Trần Thanh Liêm,Thứ Tư,"[1, 2, 3]",K,B306,"24->25,29->39",50
+Cơ sở tạo hình,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Sáu,"[6, 7, 8]",K,C104,"23->25,28->39",50
+Cơ sở tạo hình 2,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Năm,"[6, 7, 8, 9]",K,C104,"29->39,41",40
+Cơ sở tạo hình 2,2,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Năm,"[1, 2, 3, 4]",K,C104,"29->39,41",40
+Cơ sở văn hóa Việt Nam,1,Tiếng Việt,,,,ThS.Nguyễn Kim Cường,Thứ Tư,"[8, 9]",K,A215,"29->39,41->44",72
+Công nghệ chế tạo IC,1,Tiếng Việt,,,,TS.Nguyễn Nhật Ân,Thứ Năm,"[1, 2, 3, 4]",V,A405,"23->25,28->39",40
+Công nghệ phần mềm,1,Tiếng Anh,,,,TS.Nguyễn Quang Vũ,Thứ Hai,"[1, 2]",K,A111,"23->25,29->40",60
+Công nghệ phần mềm,10,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Sáu,"[1, 2]",K,C105,"23->25,28->39",80
+Công nghệ phần mềm,2,Tiếng Anh,,,,TS.Nguyễn Quang Vũ,Thứ Hai,"[3, 4]",K,A111,"23->25,29->40",60
+Công nghệ phần mềm,3,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Năm,"[1, 2]",K,A214,"23->25,28->39",65
+Công nghệ phần mềm,4,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Năm,"[3, 4]",K,A214,"23->25,28->39",65
+Công nghệ phần mềm,5,Tiếng Việt,,,,ThS.Lê Viết Trương,Thứ Hai,"[6, 7]",K,A213,"23->25,29->40",65
+Công nghệ phần mềm,6,Tiếng Việt,,,,ThS.Lê Viết Trương,Thứ Hai,"[8, 9]",K,A213,"23->25,29->40",65
+Công nghệ phần mềm,7,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Tư,"[6, 7]",K,A312,"24,25,28->39,41",65
+Công nghệ phần mềm,8,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Tư,"[8, 9]",K,A312,"24,25,28->39,41",50
+Công nghệ phần mềm,9,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Tư,"[3, 4]",K,A211,"24,25,28->39,41",50
+Công nghệ và lập trình web,1,Tiếng Việt,,,,ThS.Lương Khánh Tý,Thứ Ba,"[6, 7, 8, 9]",K,B304,"23->25,29->40",65
+Công nghệ Web,1,Tiếng Việt,,,,ThS.Lê Viết Trương,Thứ Sáu,"[6, 7, 8, 9]",K,B303,29->43,65
+Công nghệ web,2,Tiếng Anh,,,,TS.Trần Văn Đại,Thứ Hai,"[1, 2, 3, 4]",K,B303,29->43,65
+Công nghệ web,3,Tiếng Anh,,,,TS.Trần Văn Đại,Thứ Sáu,"[1, 2, 3, 4, 5]",K,B303,29->43,65
+Công nghệ web,4,Tiếng Việt,,,,ThS.Lê Viết Trương,Thứ Ba,"[1, 2, 3, 4]",K,A301,29->43,65
+Digital Marketing,1,Tiếng Anh,,,,TS.Nguyễn Thị Kiều Trang,Thứ Sáu,"[1, 2]",K,A111,"23->25,28->39",65
+Digital Marketing,2,Tiếng Việt,,,,TS.Lê Phước Cửu Long,Thứ Tư,"[8, 9]",K,A211,"24,25,28->39,41",65
+Digital marketing,3,Tiếng Việt,,,,ThS.Trần Phạm Huyền Trang,Thứ Ba,"[6, 7]",K,A213,"23->25,29->40",65
+Digital marketing,4,Tiếng Việt,,,,ThS.Trần Phạm Huyền Trang,Thứ Ba,"[8, 9]",K,A213,"23->25,29->40",65
+Đại số tuyến tính,1,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Hai,"[3, 4]",K,A112,29->43,69
+Đại số tuyến tính,10,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Sáu,"[3, 4]",K,A213,29->43,69
+Đại số tuyến tính,11,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Ba,"[8, 9]",K,A114,29->43,69
+Đại số tuyến tính,12,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Ba,"[6, 7]",K,A114,29->43,69
+Đại số tuyến tính,13,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Tư,"[6, 7]",K,A112,"29->39,41->44",69
+Đại số tuyến tính,14,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Tư,"[3, 4]",K,A214,"29->39,41->44",69
+Đại số tuyến tính,15,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Tư,"[1, 2]",K,A214,"29->39,41->44",69
+Đại số tuyến tính,16,Tiếng Việt,,,,ThS.Nguyễn Quốc Thịnh,Thứ Tư,"[8, 9]",K,A112,"29->39,41->44",69
+Đại số tuyến tính,2,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Hai,"[1, 2]",K,A112,29->43,69
+Đại số tuyến tính,3,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Ba,"[3, 4]",K,A113,29->43,69
+Đại số tuyến tính,4,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Ba,"[1, 2]",K,A113,29->43,69
+Đại số tuyến tính,5,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Năm,"[8, 9]",K,A112,"29->39,41->44",69
+Đại số tuyến tính,6,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Năm,"[6, 7]",K,A112,"29->39,41->44",69
+Đại số tuyến tính,7,Tiếng Việt,,,,.,Thứ Sáu,"[8, 9]",(Chọn),,29->43,0
+Đại số tuyến tính,8,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Sáu,"[6, 7]",K,A111,29->43,69
+Đại số tuyến tính,9,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Sáu,"[1, 2]",K,A213,29->43,69
+Đảm bảo chất lượng và Kiểm thử phần mềm,1,Tiếng Việt,,,,TS.Nguyễn Quang Vũ,Thứ Tư,"[7, 8, 9]",K,A103,"24,25,28->39,41",60
+Đảm bảo chất lượng và Kiểm thử phần mềm,2,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Năm,"[1, 2, 3]",V,A304,"23->25,28->39",65
+Đảm bảo chất lượng và Kiểm thử phần mềm,3,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Năm,"[6, 7, 8]",V,A206,"23->25,28->39",65
+Đảm bảo chất lượng và Kiểm thử phần mềm,4,Tiếng Việt,,,,ThS.Dương Thị Mai Nga,Thứ Ba,"[1, 2, 3]",V,A302,"23->25,29->40",70
+Đề án 1,1,Tiếng Việt,BA,,,Khoa.KTS _TMĐT,,[],Chưa xếp phòng,,29->43,450
+Đề án 3,1,Tiếng Việt,BA,,,Khoa.KTS _TMĐT,,[],Chưa xếp phòng,,"23->25,29->40",500
+Đề án 5,1,Tiếng Việt,BA,,,Khoa.KTS _TMĐT,,[],Chưa xếp phòng,,"23->25,29->40",480
+Điện toán đám mây,1,Tiếng Việt,,,,TS.Nguyễn Hà Huy Cường,Thứ Năm,"[1, 2, 3, 4]",K,B306,"18->25,29,30",0
+Điện toán đám mây,3,Tiếng Việt,,,,TS.Nguyễn Hà Huy Cường,Thứ Tư,"[6, 7, 8]",V,A402,"24->25,29->39",68
+Điện toán đám mây,4,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Hai,"[1, 2, 3]",V,A211,"23->25,29->36,38,39",68
+Điện toán đám mây,5,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Sáu,"[6, 7, 8]",V,A210,"23->25,29->38",68
+Điện toán đám mây,6,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Năm,"[1, 2, 3]",V,A214,"23->25,29->38",68
+Điện toán đám mây,7,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Năm,"[6, 7, 8]",V,A402,"23->25,29->38",68
+Điện toán đám mây,8,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Ba,"[6, 7, 8]",V,A403,"23->25,29->38",68
+Điện tử ứng dụng,1,Tiếng Việt,,,,ThS.Phan Thị Quỳnh Hương,Thứ Sáu,"[1, 2, 3, 4]",V,A304,"23->25,28->39",65
+Điện tử ứng dụng,2,Tiếng Anh,,,,TS.Vương Công Đạt,Thứ Sáu,"[6, 7, 8, 9]",K,A311,"23->25,28->39",70
+Đồ án chuyên ngành 1,,Tiếng Việt,CE,"ES,IC",,Khoa.KTMT _ĐT,,[],(Chọn),,"23->25,29->40",200
+Đồ án chuyên ngành 1,1,Tiếng Việt,IT,,,Khoa.KH MT,,[],Chưa xếp phòng,,"23->25,29->40",750
+Đồ án chuyên ngành 1,2,Tiếng Việt,IT,"IR,NS",,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,"23->25,29->40",150
+Đồ án chuyên ngành 2,,Tiếng Việt,,,,.,,[],(Chọn),,,0
+Đồ án chuyên ngành 2 -1,,Tiếng Việt,,,,TS.Nguyễn Văn  Bình,Thứ _,[],Khác,_,20-31,
+Đồ án chuyên ngành 2,,Tiếng Việt,IT,,Đợt 2,Khoa.KH MT,,[],(Chọn),,"25,29->40",40
+Đồ án chuyên ngành 2,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,18->31,0
+Đồ án chuyên ngành 2,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,18->31,0
+Đồ án chuyên ngành 2,,Tiếng Việt,,,IT(1C),.,,[],(Chọn),,,0
+Đồ án chuyên ngành 2,,Tiếng Việt,,,IT(1C),TS.Nguyễn Vũ Anh Quang,Thứ _,[],Khác,_,19->31,
+Đồ án chuyên ngành 3,1,Tiếng Việt,CE,,,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,"23->25,29->40",120
+Đồ án chuyên ngành 3,1,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,18->31,0
+Đồ án chuyên ngành 3,2,Tiếng Việt,IT,,,Khoa.KH MT,,[],Chưa xếp phòng,,"23->25,29->40",560
+Đồ án chuyên ngành 3,3,Tiếng Việt,IT,,,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,"23->25,29->40",70
+Đồ án chuyên ngành 3 -1,,Tiếng Việt,,,,TS.Hồ Văn Phi,Thứ Hai,"[1, 2, 3]",K,A104,20-31,
+Đồ án chuyên ngành 3 -2,,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Hai,"[1, 2]",V,A205 (P. Hiệu phó),20-31,
+Đồ án chuyên ngành 3 -3,,Tiếng Việt,,,,TS.Nguyễn Sĩ Thìn,Thứ Bảy,"[1, 2]",K,A204,20-31,
+Đồ án chuyên ngành 3 -4,,Tiếng Việt,,,,TS.Nguyễn Văn Lợi,Thứ Ba,"[3, 4]",K,B208,20-31,
+Đồ án chuyên ngành 3 -5,,Tiếng Việt,,,,TS.Trần Văn Đại,Thứ Tư,"[3, 4]",K,A104,20-31,
+Đồ án chuyên ngành 3 -6,,Tiếng Việt,,,,ThS.Võ Ngọc Đạt,Thứ Hai,"[1, 2]",K,A210,20-31,
+Đồ án chuyên ngành 3 -7,,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Sáu,"[2, 3]",K,D1.302 (P. Seminar Khoa KTMT),20-31,
+Đồ án chuyên ngành 3 -8,,Tiếng Việt,,,,TS.Nguyễn Đức Hiển,Thứ Hai,"[6, 7]",K,D1.302 (P. Seminar Khoa KTMT),20-31,
+Đồ án chuyên ngành 3 -9,,Tiếng Việt,,,,TS.Trần Uyên Trang,Thứ _,[],Khác,_,20-31,
+Đồ án chuyên ngành 3 TC -1,,Tiếng Việt,,,,TS.Nguyễn Sĩ Thìn,Thứ Bảy,"[1, 2]",K,A204,20-31,
+Đồ án chuyên ngành 3 TC -2,,Tiếng Việt,,,,TS.Lê Tân,Thứ Hai,"[3, 4]",V,A212,20-31,
+Đồ án cơ cở 2,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"24,25,29->40",40
+Đồ án cơ sở 1,1,Tiếng Việt,CE,,"GCE,CE,GIC",Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,29->43,200
+Đồ án cơ sở 1,1,Tiếng Việt,IT,,,Khoa.KH MT,,[],Chưa xếp phòng,,29->43,850
+Đồ án cơ sở 1,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"25,29->40",80
+Đồ án cơ sở 1,2,Tiếng Việt,IT,NS,,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,29->43,80
+Đồ án cơ sở 2  1 tín chỉ,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"25,29->40",40
+Đồ án cơ sở 3,1,Tiếng Việt,CE,"ES,IC",,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,"23->25,29->40",130
+Đồ án cơ sở 3 -1,,Tiếng Việt,,,,ThS.Đỗ Công Đức,Thứ _,[],Khác,_,20-31,
+Đồ án cơ sở 3 -1,,Tiếng Việt,,,,TS.Lê Tân,Thứ Hai,"[3, 4]",V,A212,20-31,
+Đồ án cơ sở 3 -2,,Tiếng Việt,,,,ThS.Lê Thành Công,Thứ Hai,"[1, 2]",V,A314,20-31,
+Đồ án cơ sở 3,,Tiếng Việt,IT,,đợt 1,Khoa.KH MT,,[],(Chọn),,18->31,0
+Đồ án cơ sở 3,3,Tiếng Việt,IT,,,Khoa.KH MT,,[],Chưa xếp phòng,,"23->25,29->40",780
+Đồ án cơ sở 3,4,Tiếng Việt,IT,NS,,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,"23->25,29->40",100
+Đồ án cơ sở 3,,Tiếng Việt,IT,,Đợt 1,Khoa.KH MT,,[],(Chọn),,18->31,0
+Đồ án cơ sở 4,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"25,29->40",80
+Đồ án môn học Luật kinh doanh,,Tiếng Việt,,,,Khoa.KTS _TMĐT,,[],(Chọn),,"25,29->40",40
+Đồ án tốt nghiệp,,Tiếng Việt,IT,,,Khoa.KH MT,Thứ _,[],(Chọn),,29->46,80
+Đồ họa 2D,1,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Năm,"[1, 2, 3]",K,B301,"23->25,28->39",65
+Đồ họa 3D,1,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Năm,"[1, 2, 3, 4]",V,A210,"23->25,29->37",60
+Đồ họa xử lý ảnh,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Hai,"[6, 7, 8]",K,B301,29->43,72
+GDTC 1,1,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Ba,"[1, 2]",K,Sân điền kinh,29->43,45
+GDTC 1,2,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Ba,"[1, 2]",K,Sân điền kinh,29->43,45
+GDTC 1,3,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Ba,"[8, 9]",K,Sân điền kinh,29->43,45
+GDTC 1,4,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Ba,"[8, 9]",K,Sân điền kinh,29->43,45
+GDTC 1,5,Tiếng Việt,,,Điền kinh,ThS.Lê Quang Phước,Thứ Tư,"[1, 2]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 1,6,Tiếng Việt,,,Điền kinh,ThS.Lê Quang Phước,Thứ Tư,"[1, 2]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 1,7,Tiếng Việt,,,Điền kinh,ThS.Lê Quang Phước,Thứ Tư,"[8, 9]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 1,8,Tiếng Việt,,,Điền kinh,ThS.Lê Quang Phước,Thứ Tư,"[8, 9]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 1,9,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Năm,"[1, 2]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 1,10,Tiếng Việt,,,Điền kinh,ThS.Nguyễn Văn Thắng,Thứ Năm,"[1, 2]",K,Sân điền kinh,"29->39,41->44",45
+GDTC 2,1,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Tư,"[1, 2]",K,Sân bóng chuyền,"29->39,41->44",50
+GDTC 2,2,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Tư,"[1, 2]",K,Sân bóng chuyền,"29->39,41->44",50
+GDTC 2,3,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Tư,"[8, 9]",K,Sân bóng chuyền,"29->39,41->44",50
+GDTC 2,4,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Tư,"[8, 9]",K,Sân bóng chuyền,"29->39,41->44",50
+GDTC 2,5,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Sáu,"[8, 9]",K,Sân bóng chuyền,29->43,50
+GDTC 2,6,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Sáu,"[8, 9]",K,Sân bóng chuyền,29->43,50
+GDTC 2,1,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Ba,"[1, 2]",K,Sân bóng rổ,29->43,50
+GDTC 2,2,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Ba,"[1, 2]",K,Sân bóng rổ,29->43,50
+GDTC 2,3,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Ba,"[8, 9]",K,Sân bóng rổ,29->43,50
+GDTC 2,4,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Ba,"[8, 9]",K,Sân bóng rổ,29->43,50
+GDTC 2,5,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Năm,"[8, 9]",K,Sân bóng rổ,"29->39,41->44",50
+GDTC 2,6,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Năm,"[8, 9]",K,Sân bóng rổ,"29->39,41->44",50
+GDTC 2,1,Tiếng Việt,,,Cầu lông,ThS.Phạm Nhật Trường,Thứ Hai,"[8, 9]",K,T3-TTSV.1,29->43,50
+GDTC 2,2,Tiếng Việt,,,Cầu lông,ThS.Phạm Nhật Trường,Thứ Hai,"[8, 9]",K,T3TTSV.CL1,29->43,50
+GDTC 2,5,Tiếng Việt,,,Cầu lông,ThS.Hồ Anh Hưng,Thứ Năm,"[8, 9]",K,T3-TTSV.1,"29->39,41->44",50
+GDTC 2,6,Tiếng Việt,,,Cầu lông,ThS.Hồ Anh Hưng,Thứ Năm,"[8, 9]",K,T3-TTSV.1,"29->39,41->44",50
+GDTC 2,1,Tiếng Việt,,,Nhịp điệu,ThS.Trần Thị Vi Vân,Thứ Ba,"[1, 2]",K,Tầng 2-TTSV,29->43,50
+GDTC 2,2,Tiếng Việt,,,Nhịp điệu,ThS.Trần Thị Vi Vân,Thứ Ba,"[1, 2]",K,Tầng 2-TTSV,29->43,50
+GDTC 2,3,Tiếng Việt,,,Nhịp điệu,ThS.Trần Thị Vi Vân,Thứ Năm,"[8, 9]",K,Tầng 2-TTSV,"29->39,41->44",50
+GDTC 2,1,Tiếng Việt,,,thể dục,ThS.Nguyễn Ngọc Quỳnh Dung,Thứ Ba,"[1, 2]",K,T3-TTSV.1,29->43,50
+GDTC 2,2,Tiếng Việt,,,thể dục,ThS.Nguyễn Ngọc Quỳnh Dung,Thứ Ba,"[1, 2]",K,T3TTSV.CL1,29->43,50
+GDTC 2,3,Tiếng Việt,,,Thể dục,ThS.Trần Thị Vi Vân,Thứ Năm,"[8, 9]",K,điền kinh.1,"29->39,41->44",50
+GDTC 3,,Tiếng Việt,,,Không có,ThS.Nguyễn Văn Thắng,Thứ Bảy,"[1, 2]",K,T3-TTSV.1,"23->25,29->40",50
+GDTC 4,1,Tiếng Việt,,,Bóng bàn,ThS.Nguyễn Ngọc Huy,Thứ Tư,"[8, 9]",K,Tầng 1-TTSV,"24,25,28->39,41",50
+GDTC 4,2,Tiếng Việt,,,Bóng bàn,ThS.Nguyễn Ngọc Huy,Thứ Tư,"[8, 9]",K,Tầng 1-TTSV,"24,25,28->39,41",50
+GDTC 4,1,Tiếng Việt,,,Bóng chuyền,ThS.Lê Ngô Anh Quân,Thứ Ba,"[1, 2]",K,Sân bóng chuyền,"23->25,29->40",50
+GDTC 4,2,Tiếng Việt,,,Bóng chuyền,ThS.Lê Ngô Anh Quân,Thứ Ba,"[1, 2]",K,Sân bóng chuyền,"23->25,29->40",50
+GDTC 4,3,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Ba,"[8, 9]",K,Sân bóng chuyền 1,"23->25,29->40",50
+GDTC 4,4,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Ba,"[8, 9]",K,bóng chuyền.1,"23->25,29->40",50
+GDTC 4,5,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Năm,"[8, 9]",K,Sân bóng chuyền,"23->25,28->39",50
+GDTC 4,6,Tiếng Việt,,,Bóng chuyền,ThS.Nguyễn Văn Thắng,Thứ Năm,"[8, 9]",K,Sân bóng chuyền,"23->25,28->39",50
+GDTC 4,1,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Hai,"[1, 2]",K,Sân bóng rổ,"23->25,29->40",50
+GDTC 4,2,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Hai,"[1, 2]",K,Sân bóng rổ,"23->25,29->40",50
+GDTC 4,3,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Hai,"[8, 9]",K,Sân bóng rổ,"23->25,29->40",50
+GDTC 4,4,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Hai,"[8, 9]",K,Sân bóng rổ,"23->25,29->40",50
+GDTC 4,5,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Sáu,"[1, 2]",K,Sân bóng rổ,"23->25,28->39",50
+GDTC 4,6,Tiếng Việt,,,Bóng rổ,ThS.Lê Quang Phước,Thứ Sáu,"[1, 2]",K,Sân bóng rổ,"23->25,28->39",50
+GDTC 4,1,Tiếng Việt,,,Cầu lông,ThS.Cao Đức Anh,Thứ Hai,"[1, 2]",K,T3-TTSV.1,"23->25,29->40",50
+GDTC 4,2,Tiếng Việt,,,Cầu lông,ThS.Cao Đức Anh,Thứ Hai,"[1, 2]",K,T3-TTSV.1,"23->25,29->40",50
+GDTC 4,3,Tiếng Việt,,,Cầu lông,ThS.Phạm Nhật Trường,Thứ Tư,"[8, 9]",K,T3-TTSV.1,"24,25,28->39,41",50
+GDTC 4,4,Tiếng Việt,,,Cầu lông,ThS.Phạm Nhật Trường,Thứ Tư,"[8, 9]",K,T3-TTSV.1,"24,25,28->39,41",50
+GDTC 4,1,Tiếng Việt,,,Nhịp điệu,ThS.Trần Thị Vi Vân,Thứ Hai,"[8, 9]",K,Tầng 2-TTSV,"23->25,29->40",50
+GDTC 4,2,Tiếng Việt,,,Nhịp điệu,ThS.Trần Thị Vi Vân,Thứ Hai,"[8, 9]",K,Tầng 2-TTSV,"23->25,29->40",50
+GDTC 4,1,Tiếng Việt,,,Yoga,ThS.Trần Thị Vi Vân,Thứ Năm,"[1, 2]",K,Tầng 2-TTSV,"23->25,28->39",50
+GDTC 4,2,Tiếng Việt,,,Yoga,ThS.Trần Thị Vi Vân,Thứ Năm,"[1, 2]",K,Tầng 2-TTSV,"23->25,28->39",50
+GDTC 4,,Tiếng Việt,,,Cầu lông,.,Thứ Ba,"[8, 9]",(Chọn),,"23->25,29->40",0
+GDTC 4,,Tiếng Việt,,,thể dục,ThS.Nguyễn Gia Huy (TC),Thứ Ba,"[8, 9]",K,T3-TTSV.1,"23->25,29->40",50
+Giám sát hệ thống mạng,2,Tiếng Việt,,,,ThS.Lê Tự Thanh,Thứ Năm,"[6, 7, 8, 9]",V,A212,"24->25,28->39,41",72
+Giáo dục quốc phòng,1,Tiếng Việt,,,,Khoa.Khoa GDQP-AN,,[],Chưa xếp phòng,,29->43,1500
+Hành vi người tiêu dùng,1,Tiếng Anh,,,,TS.Nguyễn Thanh Hoài,Thứ Ba,"[6, 7, 8]",K,A315,"23->25,29->40",70
+Hành vi người tiêu dùng,2,Tiếng Việt,,,,TS.Nguyễn Thị Kiều Trang,Thứ Sáu,"[6, 7, 8]",K,A312,"23->25,28->39",70
+Hệ chuyên gia,1,Tiếng Việt,,,,TS.Lê Tân,Thứ Hai,"[1, 2, 3]",V,A212,"23->25,29->36,38,39",65
+Hệ điều hành nhúng,1,Tiếng Anh,,,,TS.Nguyễn Nhật Ân,Thứ Năm,"[6, 7, 8]",V,A214,"23->25,28->39",40
+Hệ thống di động và cảm biến,1,Tiếng Việt,,,,TS.Trần Thế Sơn,Thứ Tư,"[7, 8, 9]",K,B309,"24,25,28->39,41",65
+Hệ thống di động và cảm biến,2,Tiếng Việt,,,,TS.Trần Thế Sơn,Thứ Năm,"[6, 7, 8]",K,B301,"24->25,28->40",65
+Hệ thống số,1,Tiếng Việt,,,,ThS.Trần Thị Trà Vinh,Thứ Sáu,"[1, 2, 3]",V,A301,"23->25,29->38",40
+Hệ thống thời gian thực,1,Tiếng Anh,,,,TS.Vương Công Đạt,Thứ Ba,"[6, 7, 8]",V,A405,"23->25,29->40",40
+Hệ thống thực tế ảo,1,Tiếng Anh,,,,TS.Vương Công Đạt,Thứ Sáu,"[1, 2, 3]",V,A402,"23->25,28->39",20
+Hình họa,1,Tiếng Việt,,,,ThS.Nguyễn Trọng Công Thành,Thứ Ba,"[6, 7, 8, 9]",K,C107,"23->25,29->37",55
+Hình họa 2,1,Tiếng Việt,,,,ThS.Nguyễn Trọng Công Thành,Thứ Sáu,"[6, 7, 8, 9]",K,C107,29->40,40
+Hình họa 2,2,Tiếng Việt,,,,ThS.Nguyễn Trọng Công Thành,Thứ Sáu,"[1, 2, 3, 4]",K,C107,29->40,40
+Hoạch định nguồn lực doanh nghiệp,1,Tiếng Anh,,,,TS.Văn Hùng Trọng,Thứ Tư,"[1, 2, 3]",V,A303,"24,25,29->39",65
+Hoạch định nguồn lực doanh nghiệp,2,Tiếng Việt,,,,ThS.Bùi Trần Huân,Thứ Sáu,"[6, 7, 8]",K,A313,"23->25,29->38",70
+Hoạch định nguồn lực doanh nghiệp,3,Tiếng Việt,,,,TS.Phan Văn Thành,Thứ Tư,"[6, 7, 8]",K,A315,"24,25,29->39",70
+Học máy,1,Tiếng Anh,,,,TS.Nguyễn Sĩ Thìn,Thứ Hai,"[1, 2, 3, 4]",V,A401,"23->25,29->40",71
+Học máy,2,Tiếng Việt,,,,TS.Nguyễn Sĩ Thìn,Thứ Hai,"[6, 7, 8, 9]",V,A401,"23->25,29->40",65
+Học máy,3,Tiếng Anh,,,,ThS.Nguyễn Đỗ Công Pháp,Thứ Sáu,"[1, 2, 3, 4]",V,A401,"23->25,28->39",65
+Học máy,4,Tiếng Việt,,,,ThS.Nguyễn Đỗ Công Pháp,Thứ Sáu,"[6, 7, 8, 9]",V,A212,"23->25,28->39",65
+Học máy,5,Tiếng Việt,,,,ThS.Nguyễn Đỗ Công Pháp,Thứ Tư,"[6, 7, 8, 9]",V,A403,"24,25,28->39,41",65
+Học máy,6,Tiếng Việt,,,,ThS.Mai Lam,Thứ Năm,"[6, 7, 8, 9]",V,A401,"23->25,28->39",60
+Học máy,7,Tiếng Việt,,,,ThS.Mai Lam,Thứ Tư,"[6, 7, 8, 9]",V,A405,"24,25,28->39,41",70
+Học máy,8,Tiếng Việt,,,,ThS.Mai Lam,Thứ Năm,"[1, 2, 3, 4]",V,A401,"23->25,28->39",65
+Học sâu,2,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Sáu,"[1, 2, 3, 4]",V,A212,"23->25,28->39",68
+Học sâu,3,Tiếng Việt,,,,TS.Trần Uyên Trang,Thứ Năm,"[6, 7, 8, 9]",V,A403,"23->25,28->39",68
+Học sâu,4,Tiếng Việt,,,,.,Thứ Ba,[],(Chọn),,"23->25,29->40",0
+Học sâu,5,Tiếng Việt,,,,TS.Trần Uyên Trang,Thứ Ba,"[1, 2, 3, 4]",V,A304,"23->25,29->40",68
+Kế toán quản trị,1,Tiếng Việt,,,,ThS.Trần Thị Mỹ Châu,Thứ Hai,"[1, 2, 3]",V,A209,"23->25,29->40",50
+Kế toán tài chính doanh nghiệp,1,Tiếng Việt,,,,ThS.Vũ Thị Tuyết Mai,Thứ Ba,"[1, 2, 3]",K,A212,"23->25,29->40",50
+Kho dữ liệu,1,Tiếng Việt,,,,ThS.Trần Thanh Liêm,Thứ Tư,"[6, 7, 8]",V,A212,"24->25,29->39",68
+Khóa luận tốt nghiệp,1,Tiếng Việt,BA,,,Khoa.KTS _TMĐT,,[],Chưa xếp phòng,,"23->25,29->40",400
+Khởi nghiệp và đổi mới sáng tạo,1,Tiếng Anh,,,,ThS.Bùi Trần Huân,Thứ Sáu,"[3, 4]",K,A314,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,10,Tiếng Anh,,,,ThS.Bùi Trần Huân,Thứ Sáu,"[1, 2]",K,A314,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,11,Tiếng Việt,,,,ThS.Vũ Thị Tuyết Mai,Thứ Ba,"[6, 7]",K,A212,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,12,Tiếng Việt,,,,ThS.Vũ Thị Tuyết Mai,Thứ Ba,"[8, 9]",K,A212,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,13,Tiếng Việt,,,,ThS.Lê Thị Hải Vân,Thứ Tư,"[8, 9]",K,A214,"29->39,41->44",67
+Khởi nghiệp và đổi mới sáng tạo,14,Tiếng Việt,,,,ThS.Lê Thị Hải Vân,Thứ Tư,"[6, 7]",K,A214,"29->39,41->44",67
+Khởi nghiệp và đổi mới sáng tạo,2,Tiếng Anh,,,,ThS.Đinh Nguyễn Khánh Phương,Thứ Sáu,"[1, 2]",K,A214,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,3,Tiếng Việt,,,,ThS.Nguyễn Thị Như Quỳnh,Thứ Ba,"[1, 2]",K,A114,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,4,Tiếng Việt,,,,ThS.Nguyễn Thị Như Quỳnh,Thứ Ba,"[3, 4]",K,A114,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,5,Tiếng Việt,,,,ThS.Ngô Thị Hiền Trang,Thứ Năm,"[6, 7]",K,A113,"29->39,41->44",67
+Khởi nghiệp và đổi mới sáng tạo,6,Tiếng Việt,,,,.,Thứ Năm,"[8, 9]",(Chọn),,"29->39,41->44",0
+Khởi nghiệp và đổi mới sáng tạo,7,Tiếng Việt,,,,ThS.Trần Ngọc Phương Thảo,Thứ Sáu,"[6, 7]",K,A114,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,8,Tiếng Việt,,,,ThS.Trần Ngọc Phương Thảo,Thứ Sáu,"[8, 9]",K,A114,29->43,67
+Khởi nghiệp và đổi mới sáng tạo,9,Tiếng Việt,,,,ThS.Trần Ngọc Phương Thảo,Thứ Sáu,"[3, 4]",K,A214,29->43,67
+Kiến trúc máy tính,1,Tiếng Anh,,,,TS.Đặng Quang Hiển,Thứ Sáu,"[1, 2]",K,A215,29->43,65
+Kiến trúc và giao thức IoT,1,Tiếng Việt,,,,TS.Dương Hữu Ái,Thứ Ba,"[6, 7]",K,A313,"23->25,29->40",60
+Kinh doanh quốc tế,1,Tiếng Việt,,,,TS.Võ Thị Thanh  Thảo,Thứ Hai,"[6, 7, 8]",V,A302,"23->25,29->40",71
+Kinh doanh quốc tế,2,Tiếng Việt,,,,TS.Võ Thị Thanh  Thảo,Thứ Hai,"[1, 2, 3]",V,A207,"23->25,29->40",71
+Kinh tế chính trị Mác - Lênin,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Năm,"[3, 4]",K,C105,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,14,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Sáu,"[3, 4]",K,C205,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,15,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Sáu,"[1, 2]",K,C205,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,16,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Sáu,"[8, 9]",K,C105,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,17,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Sáu,"[6, 7]",K,C105,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,18,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Ba,"[8, 9]",K,C105,"23->25,29->40",69
+Kinh tế chính trị Mác - Lênin,19,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Ba,"[6, 7]",K,C105,"23->25,29->40",69
+Kinh tế chính trị Mác - Lênin,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mỹ Hạnh,Thứ Năm,"[1, 2]",K,C105,"23->25,28->39",69
+Kinh tế chính trị Mác - Lênin,3,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Hai,"[8, 9]",K,C206,"23->25,29->40",69
+Kinh tế chính trị Mác - Lênin,4,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Hai,"[6, 7]",K,C206,"23->25,29->40",69
+Kinh tế chính trị Mác - Lênin,5,Tiếng Việt,,,,ThS.Lương Xuân Thành,Thứ Hai,"[3, 4]",K,C206,"23->25,29->40",69
+Kinh tế vĩ mô,1,Tiếng Việt,,,,ThS.Trương Hoàng Tú Nhi,Thứ Sáu,"[6, 7, 8]",K,A215,29->43,60
+Kinh tế vĩ mô,2,Tiếng Việt,,,,TS.Phan Văn Thành,Thứ Ba,"[1, 2, 3]",K,A312,29->43,60
+Kinh tế vĩ mô,3,Tiếng Anh,,,,TS.Lê Thị Minh Đức,Thứ Hai,"[1, 2, 3]",K,A101,29->43,60
+Kinh tế vĩ mô,4,Tiếng Việt,,,,ThS.Vũ Thu Hà,Thứ Tư,"[6, 7, 8]",K,A114,"29->39,41->44",66
+Kinh tế vĩ mô,5,Tiếng Việt,,,,ThS.Trần Thị Mỹ Châu,Thứ Tư,"[1, 2, 3]",K,A314,"29->39,41->44",66
+Kinh tế vĩ mô,6,Tiếng Việt,,,,ThS.Vũ Thị Tuyết Mai,Thứ Sáu,"[1, 2, 3]",K,A307,29->43,66
+Kinh tế vĩ mô,7,Tiếng Việt,,,,ThS.Đào Thị Thu Hường,Thứ Hai,"[6, 7, 8]",K,A303,29->43,66
+Kỹ thuật đồ họa ứng dụng,1,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Ba,"[1, 2, 3, 4]",K,B308,"23->25,29->39",50
+Kỹ thuật đồ họa ứng dụng,2,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Năm,"[6, 7, 8, 9]",K,B308,"23->25,29->39",65
+Kỹ thuật đồ họa ứng dụng,3,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Hai,"[1, 2, 3, 4]",K,B308,"23->25,29->39",65
+Kỹ thuật đồ họa ứng dụng,4,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Năm,"[1, 2, 3, 4]",K,B308,"23->25,29->39",65
+Kỹ thuật đồ họa ứng dụng,5,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Tư,"[1, 2, 3, 4]",K,B308,"24,25,28->39",65
+Kỹ thuật đồ họa ứng dụng,6,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Hai,"[6, 7, 8, 9]",K,B308,"23->25,29->39",65
+Kỹ thuật đồ họa ứng dụng,7,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Sáu,"[6, 7, 8, 9]",K,B308,"23->25,29->39",65
+Kỹ thuật đồ họa ứng dụng,8,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Ba,"[1, 2, 3, 4]",K,B301,"23->25,29->39",65
+Kỹ thuật mạch điện tử,1,Tiếng Anh,,,,TS.Nguyễn Vũ Anh Quang,Thứ Ba,"[6, 7, 8, 9]",K,A101,29->43,65
+Kỹ thuật mạch điện tử,2,Tiếng Anh,,,,TS.Nguyễn Vũ Anh Quang,Thứ Tư,"[6, 7, 8, 9]",K,A307,"29->39,41->44",65
+Kỹ thuật mạch điện tử,3,Tiếng Việt,,,,PGS.TS.Tăng Tấn Chiến,Thứ Tư,"[1, 2, 3, 4]",K,A205,"29->39,41->44",65
+Lập trình di động,1,Tiếng Anh,,,,TS.Lý Quỳnh Trân,Thứ Tư,"[6, 7, 8, 9]",K,B301,"24,25,28->39,41",60
+Lập trình di động,10,Tiếng Việt,,,,ThS.Võ Ngọc Đạt,Thứ Năm,"[6, 7, 8, 9]",K,B304,"23->25,28->39",65
+Lập trình di động,11,Tiếng Việt,,,,ThS.Trịnh Thị Ngọc Linh,Thứ Sáu,"[6, 7, 8, 9]",K,A205,"23->25,28->39",65
+Lập trình di động,12,Tiếng Việt,,,,ThS.Trịnh Thị Ngọc Linh,Thứ Sáu,"[1, 2, 3, 4]",K,B307,"23->25,28->39",65
+Lập trình di động,13,Tiếng Việt,,,,ThS.Trịnh Thị Ngọc Linh,Thứ Ba,"[6, 7, 8, 9]",K,B302,"23->25,29->40",65
+Lập trình di động,14,Tiếng Việt,,,,ThS.Trịnh Thị Ngọc Linh,Thứ Ba,"[1, 2, 3, 4]",K,A103,"23->25,29->40",65
+Lập trình di động,2,Tiếng Anh,,,,TS.Lý Quỳnh Trân,Thứ Năm,"[1, 2, 3, 4]",K,A103,"23->25,28->39",60
+Lập trình di động,3,Tiếng Việt,,,,ThS.Võ Ngọc Đạt,Thứ Sáu,"[1, 2, 3, 4]",K,B305,"23->25,28->39",65
+Lập trình di động,4,Tiếng Việt,,,,ThS.Võ Ngọc Đạt,Thứ Sáu,"[6, 7, 8, 9]",K,A303,"23->25,28->39",65
+Lập trình di động,5,Tiếng Việt,,,,ThS.Võ Ngọc Đạt,Thứ Tư,"[1, 2, 3, 4]",K,B307,"24,25,28->39,41",65
+Lập trình di động,6,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Năm,"[1, 2, 3, 4]",K,B302,"23->25,28->39",65
+Lập trình di động,7,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Năm,"[6, 7, 8, 9]",K,B303,"23->25,28->39",65
+Lập trình di động,8,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Ba,"[6, 7, 8, 9]",K,B301,"23->25,29->40",65
+Lập trình di động,9,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Ba,"[1, 2, 3, 4]",K,A101,"23->25,29->40",60
+Lập trình Game nâng cao,1,Tiếng Việt,,,,ThS.Đặng Đại Việt,Thứ Năm,"[6, 7, 8]",V,A211,"23->25,28->39",70
+Lập trình hệ thống nhúng,1,Tiếng Việt,,,,ThS.Nguyễn Đức  Phước,Thứ Bảy,"[1, 2, 3, 4]",K,A101,"23->25,28->39",20
+Lập trình Java,1,Tiếng Anh,,,,PGS.TS.Huỳnh Công  Pháp,Thứ Tư,"[1, 2]",K,A101,"29->39,41->44",65
+Lập trình Java,1,Tiếng Anh,,,,ThS.Hà Thị Minh Phương,Thứ Tư,"[3, 4]",K,A101,"29->39,41->44",65
+Lập trình Java,10,Tiếng Anh,,,,ThS.Hà Thị Minh Phương,Thứ Hai,"[1, 2, 3, 4]",K,A107,29->43,65
+Lập trình Java,11,Tiếng Việt,,,,TS.Lê Tân,Thứ Năm,"[1, 2, 3, 4]",K,A303,"29->39,41->44",65
+Lập trình Java,12,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Tư,"[1, 2]",K,A113,"29->39,41->44",65
+Lập trình Java,12,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Năm,"[3, 4]",K,A305,"29->39,41->44",65
+Lập trình Java,13,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Tư,"[3, 4]",K,A113,"29->39,41->44",65
+Lập trình Java,13,Tiếng Việt,,,,TS.Huỳnh Ngọc Thọ,Thứ Năm,"[1, 2]",K,A305,"29->39,41->44",65
+Lập trình Java,14,Tiếng Việt,,,,ThS.Lê Thành Công,Thứ Hai,"[1, 2, 3, 4]",K,B302,29->43,65
+Lập trình Java,15,Tiếng Việt,,,,TS.Lê Tân,Thứ Ba,"[1, 2, 3, 4]",K,B302,29->43,65
+Lập trình Java,2,Tiếng Anh,,,,ThS.Hà Thị Minh Phương,Thứ Tư,"[6, 7, 8, 9]",K,A101,"29->39,41->44",65
+Lập trình Java,3,Tiếng Anh,,,,.,Thứ Sáu,[],(Chọn),,29->43,0
+Lập trình Java,4,Tiếng Việt,,,,ThS.Lê Thành Công,Thứ Năm,"[1, 2, 3, 4]",K,A301,"29->39,41->44",65
+Lập trình Java,5,Tiếng Việt,,,,ThS.Lê Thành Công,Thứ Hai,"[6, 7, 8, 9]",K,B304,29->43,65
+Lập trình Java,6,Tiếng Việt,,,,TS.Nguyễn Thanh,Thứ Tư,"[6, 7, 8, 9]",K,B304,"29->39,41->44",65
+Lập trình Java,7,Tiếng Việt,,,,TS.Nguyễn Thanh,Thứ Năm,"[1, 2, 3, 4]",K,A307,"29->39,41->44",65
+Lập trình Java,8,Tiếng Việt,,,,TS.Nguyễn Thanh,Thứ Ba,"[1, 2, 3, 4]",K,A303,29->43,65
+Lập trình Java,9,Tiếng Việt,,,,TS.Nguyễn Thanh,Thứ Năm,"[6, 7, 8, 9]",K,A303,"29->39,41->44",65
+Lập trình mạng,1,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Hai,"[6, 7, 8]",K,A101,"23->25,29->38",65
+Lập trình mạng,2,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Năm,"[1, 2, 3]",V,A211,"23->25,29->38",65
+Lập trình Python,3,Tiếng Việt,,,,TS.Phạm Nguyễn Minh Nhựt,Thứ Năm,"[6, 7, 8, 9]",K,B302,"23->25,28->39",65
+Lập trình Python,4,Tiếng Việt,,,,TS.Phạm Nguyễn Minh Nhựt,Thứ Ba,"[6, 7, 8, 9]",V,A211,"23->25,29->40",65
+Lập trình Python,5,Tiếng Việt,,,,TS.Nguyễn Sĩ Thìn,Thứ Sáu,"[6, 7, 8, 9]",V,A211,29->43,65
+Lập trình song song,1,Tiếng Việt,,,,TS.Nguyễn Đình Lầu,Thứ Bảy,"[1, 2, 3]",K,A105,"23->25,29->38",65
+Lập trình web nâng cao,1,Tiếng Việt,,,,TS.Nguyễn Văn Lợi,Thứ Hai,"[1, 2, 3, 4]",V,A402,"23->25,29->40",60
+Lịch sử Đảng Cộng sản Việt Nam,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Ba,"[6, 7, 8]",K,C205,"18->25,29,30",0
+Lịch sử Đảng Cộng sản Việt Nam,10,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Năm,"[8, 9]",K,C106,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,11,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Năm,"[6, 7]",K,C106,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,12,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Năm,"[3, 4]",K,C206,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,13,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Năm,"[1, 2]",K,C206,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,14,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Ba,"[3, 4]",K,C105,"23->25,29->40",65
+Lịch sử Đảng Cộng sản Việt Nam,15,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Ba,"[1, 2]",K,C105,"23->25,29->40",65
+Lịch sử Đảng Cộng sản Việt Nam,16,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Sáu,"[8, 9]",K,C205,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,17,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Sáu,"[6, 7]",K,C205,"23->25,28->39",65
+Lịch sử Đảng Cộng sản Việt Nam,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Hai,"[3, 4]",K,C105,"23->25,29->36,38->41",65
+Lịch sử Đảng Cộng sản Việt Nam,3,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Hai,"[1, 2]",K,C105,"23->25,29->36,38->41",65
+Lịch sử Đảng Cộng sản Việt Nam,4,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Hai,"[8, 9]",K,C205,"23->25,29->36,38->41",65
+Lịch sử Đảng Cộng sản Việt Nam,5,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Hai,"[6, 7]",K,C205,"23->25,29->36,38->41",65
+Lịch sử Đảng Cộng sản Việt Nam,6,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Tư,"[3, 4]",K,C106,"24,25,28->39,41",65
+Lịch sử Đảng Cộng sản Việt Nam,7,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Tư,"[1, 2]",K,C106,"24,25,28->39,41",65
+Lịch sử Đảng Cộng sản Việt Nam,8,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Tư,"[8, 9]",K,C206,"24,25,28->39,41",65
+Lịch sử Đảng Cộng sản Việt Nam,9,Tiếng Việt,,,,ThS.Nguyễn Thị Mai,Thứ Tư,"[6, 7]",K,C206,"24,25,28->39,41",65
+Lịch sử mỹ thuật Việt Nam và Thế giới,1,Tiếng Việt,,,,ThS.Nguyễn Trọng Công Thành,Thứ Hai,"[1, 2]",K,A312,"23->25,29->40",81
+Luật kinh doanh,1,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Năm,"[8, 9]",K,A114,"29->39,41->44",60
+Luật kinh doanh,2,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Năm,"[6, 7]",K,A114,"29->39,41->44",65
+Luật kinh doanh,3,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Năm,"[1, 2]",K,A114,"29->39,41->44",65
+Luật kinh doanh,4,Tiếng Việt,,,,ThS.Huỳnh Thị Kim Hà,Thứ Sáu,"[1, 2]",K,A113,29->43,66
+Luật kinh doanh,5,Tiếng Việt,,,,ThS.Huỳnh Thị Kim Hà,Thứ Năm,"[1, 2]",K,A312,29->43,66
+Luật kinh doanh,6,Tiếng Việt,,,,ThS.Huỳnh Thị Kim Hà,Thứ Năm,"[3, 4]",K,A312,29->43,66
+Luật kinh doanh,7,Tiếng Việt,,,,ThS.Huỳnh Thị Kim Hà,Thứ Sáu,"[3, 4]",K,A113,29->43,66
+Luật sở hữu trí tuệ,1,Tiếng Việt,,,,TS.Võ Công Khôi,Thứ Tư,"[1, 2, 3]",K,A107,29->38,72
+Mạng cảm biến không dây,1,Tiếng Việt,,,,TS.Dương Hữu Ái,Thứ Ba,"[1, 2, 3]",V,A214,"23->25,29->38",20
+Mạng máy tính,1,Tiếng Anh,,,,TS.Nguyễn Hữu Nhật Minh,Thứ Tư,"[1, 2, 3, 4]",V,A211,"24,25,28->39,41",65
+Mạng máy tính,10,Tiếng Việt,,,,ThS.Trần Thu Thủy,Thứ Ba,"[1, 2, 3, 4]",K,A205,"23->25,29->40",65
+Mạng máy tính,11,Tiếng Việt,,,,ThS.Trần Thu Thủy,Thứ Tư,"[1, 2, 3, 4]",V,A212,"24,25,28->39,41",65
+Mạng máy tính,12,Tiếng Việt,,,,ThS.Lê Kim Trọng,Thứ Ba,"[1, 2, 3, 4]",K,A107,"23->25,29->40",65
+Mạng máy tính,13,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Năm,"[1, 2, 3, 4]",K,B303,"23->25,28->39",65
+Mạng máy tính,14,Tiếng Việt,,,,ThS.Lê Kim Trọng,Thứ Sáu,"[1, 2, 3, 4]",K,B308,"23->25,28->39",66
+Mạng máy tính,15,Tiếng Việt,,,,ThS.Lê Kim Trọng,Thứ Sáu,"[6, 7, 8, 9]",K,A207,29->43,71
+Mạng máy tính,16,Tiếng Việt,,IM,,TS.Nguyễn Hữu Nhật Minh,Thứ Hai,"[6, 7, 8]",K,A215,"23->25,29->38",50
+Mạng máy tính,2,Tiếng Anh,,,,TS.Nguyễn Hữu Nhật Minh,Thứ Tư,"[6, 7, 8, 9]",K,B302,"24,25,28->39,41",60
+Mạng máy tính,3,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Hai,"[6, 7, 8, 9]",V,A402,"23->25,29->40",65
+Mạng máy tính,4,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Hai,"[1, 2, 3, 4]",K,B305,"23->25,29->40",65
+Mạng máy tính,5,Tiếng Anh,,,,TS.Hoàng Hữu Đức,Thứ Năm,"[6, 7, 8, 9]",K,B305,"23->25,28->39",65
+Mạng máy tính,6,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Hai,"[1, 2, 3, 4]",K,B306,"23->25,29->40",65
+Mạng máy tính,7,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Hai,"[6, 7, 8, 9]",V,A403,"23->25,29->40",65
+Mạng máy tính,8,Tiếng Việt,,,,ThS.Ninh Khánh Chi,Thứ Năm,"[6, 7, 8, 9]",K,A205,"23->25,28->39",60
+Mạng máy tính,9,Tiếng Việt,,,,ThS.Trần Thu Thủy,Thứ Ba,"[6, 7, 8, 9]",K,B303,"23->25,29->40",60
+Marketing bằng công cụ tìm kiếm,1,Tiếng Anh,,,,ThS.Đặng Thị Thanh Minh,Thứ Tư,"[6, 7, 8]",V,A304,"24,25,29->39",50
+Marketing bằng công cụ tìm kiếm,2,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh Hà,Thứ Tư,"[1, 2, 3]",V,A301,"24,25,29->39",65
+Marketing căn bản,1,Tiếng Anh,,,,ThS.Đặng Thị Thanh Minh,Thứ Hai,"[1, 2, 3]",K,A103,29->43,60
+Marketing căn bản,2,Tiếng Anh,,,,TS.Nguyễn Thị Kiều Trang,Thứ Hai,"[6, 7, 8]",K,A305,29->43,60
+Marketing căn bản,3,Tiếng Anh,,,,TS.Lê Phước Cửu Long,Thứ Tư,"[1, 2, 3]",K,A112,"29->39,41->44",60
+Marketing căn bản,4,Tiếng Việt,,,,ThS.Nguyễn Thị Như Quỳnh,Thứ Hai,"[1, 2, 3]",K,A207,29->43,66
+Marketing căn bản,5,Tiếng Việt,,,,ThS.Trần Phạm Huyền Trang,Thứ Sáu,"[6, 7, 8]",K,A305,29->43,66
+Marketing căn bản,6,Tiếng Việt,,,,TS.Ngô Hải Quỳnh,Thứ Năm,"[6, 7, 8]",K,A213,"29->39,41->44",66
+Marketing căn bản,7,Tiếng Việt,,,,ThS.Nguyễn Thị Kim Ánh,Thứ Sáu,"[6, 7, 8]",K,A307,29->43,66
+Marketing nội dung,1,Tiếng Việt,,,,ThS.Lê Thị Hải Vân,Thứ Ba,"[1, 2, 3]",K,A214,"23->25,29->38",60
+Marketing nội dung,2,Tiếng Việt,,,,ThS.Huỳnh Bá Thúy Diệu,Thứ Ba,"[6, 7, 8]",V,A301,"23->25,29->38",70
+Minh họa,1,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Ba,"[6, 7, 8]",V,A210,"23->25,29->40",60
+Mô hình phát triển dự án,2,Tiếng Việt,,,,TS.Bùi Nữ Thanh Hà,Thứ Sáu,"[3, 4]",K,A111,"23->25,28->39",50
+Nghệ thuật chữ,1,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Tư,"[1, 2, 3, 4]",V,A210,"24,25,29->38",60
+Nghệ thuật chữ,2,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Sáu,"[1, 2, 3, 4]",V,A210,"23->25,29->37",60
+Nghiên cứu marketing,1,Tiếng Anh,,,,ThS.Trương Thị Viên,Thứ Năm,"[6, 7, 8]",V,A207,"23->25,28->39",60
+Nghiên cứu marketing,2,Tiếng Việt,,,,ThS.Trần Phạm Huyền Trang,Thứ Năm,"[1, 2, 3]",V,A302,"23->25,28->39",70
+Nguyên lý hệ điều hành,1,Tiếng Việt,,,,ThS.Lê Kim Trọng,Thứ Tư,"[6, 7]",K,A212,"24,25,28->39,41",65
+Nguyên lý hệ điều hành,2,Tiếng Việt,,,,ThS.Lê Kim Trọng,Thứ Tư,"[8, 9]",K,A212,"24,25,28->39,41",65
+Nguyên lý hệ điều hành,3,Tiếng Việt,,,,ThS.Trần Thu Thủy,Thứ Hai,"[1, 2]",K,A114,"23->25,29->40",65
+Nguyên lý hệ điều hành,4,Tiếng Việt,,,,ThS.Trần Thu Thủy,Thứ Hai,"[3, 4]",K,A114,"23->25,29->40",65
+Nguyên lý kế toán,1,Tiếng Việt,,,,TS.Nguyễn Thị Thu Đến,Thứ Hai,"[6, 7, 8]",K,A103,29->43,60
+Nguyên lý kế toán,2,Tiếng Việt,,,,ThS.Trần Thị Mỹ Châu,Thứ Tư,"[6, 7, 8]",K,A303,"29->39,41->44",66
+Nhập môn ngành và kỹ năng mềm,1,Tiếng Việt,CE,,,Khoa.KTMT _ĐT,,[],Chưa xếp phòng,,29->43,25
+Phân tích báo cáo tài chính,1,Tiếng Việt,,,,TS.Nguyễn Thị Thanh Huyền,Thứ Tư,"[8, 9]",K,A113,"24,25,28->39,41",50
+Phân tích dữ liệu lớn trong tài chính,1,Tiếng Việt,,,,TS.Hồ Văn Phi,Thứ Hai,"[3, 4]",K,A205,"23->25,29->40",60
+Phân tích mã độc,1,Tiếng Việt,,,,TS.Trần Thế Sơn,Thứ Sáu,"[6, 7, 8]",K,B309,"24->25,29->39",60
+Phân tích và thiết kế giải thuật,1,Tiếng Anh,,,,PGS.TS.Nguyễn Thanh Bình,Thứ Tư,"[1, 2, 3]",K,A110,"24->25,29->39",60
+Phân tích và thiết kế giải thuật,2,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Sáu,"[6, 7, 8]",V,A214,"23->25,29->38",65
+Phân tích và thiết kế giải thuật,3,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Tư,"[6, 7, 8]",V,A214,"24->25,29->39",65
+Phân tích và thiết kế giải thuật,4,Tiếng Việt,,,,TS.Hồ Văn Phi,Thứ Hai,"[6, 7, 8]",K,A205,"23->25,29->38",65
+Phân tích và thiết kế giải thuật,5,Tiếng Việt,,,,ThS.Nguyễn Thanh Cẩm,Thứ Ba,"[1, 2, 3]",V,A401,"23->25,29->38",60
+Pháp luật đại cương,1,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Sáu,"[6, 7]",K,C106,"23->25,28->39",65
+Pháp luật đại cương,10,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Ba,"[3, 4]",K,C106,"23->25,29->40",65
+Pháp luật đại cương,2,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Ba,"[6, 7]",K,C106,"23->25,29->40",65
+Pháp luật đại cương,3,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Tư,"[1, 2]",K,C206,"24,25,28->39,41",65
+Pháp luật đại cương,4,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Ba,"[8, 9]",K,C106,"23->25,29->40",65
+Pháp luật đại cương,5,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Sáu,"[8, 9]",K,C106,"23->25,28->39",65
+Pháp luật đại cương,6,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Tư,"[3, 4]",K,C206,"24,25,28->39,41",65
+Pháp luật đại cương,7,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Tư,"[6, 7]",K,C106,"24,25,28->39,41",65
+Pháp luật đại cương,8,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Tư,"[8, 9]",K,C106,"24,25,28->39,41",65
+Pháp luật đại cương,9,Tiếng Việt,,,,ThS.Nguyễn Thị Phương Thảo,Thứ Ba,"[1, 2]",K,C106,"23->25,29->40",65
+Phát triển ứng dụng di động đa nền tảng,1,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Hai,"[1, 2, 3, 4]",K,A314,"18->25,29,30",0
+Phát triển ứng dụng di động đa nền tảng,2,Tiếng Việt,,,,ThS.Ngô Lê Quân,Thứ Sáu,"[1, 2, 3]",V,A302,"23->25,29->38",65
+Phát triển ứng dụng di động đa nền tảng,3,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Sáu,"[6, 7, 8]",V,A304,"23->25,29->38",65
+Phát triển ứng dụng di động đa nền tảng,4,Tiếng Việt,,,,ThS.Nguyễn Thanh Tuấn,Thứ Hai,"[6, 7, 8]",V,A405,"23->25,29->38",70
+Quản lý hợp đồng,1,Tiếng Việt,,,,ThS.Đoàn Xuân Bích,Thứ Bảy,"[1, 2, 3]",K,A113,"23->25,29->38",40
+Quản trị dự án phần mềm,1,Tiếng Việt,,,,TS.Nguyễn Quang Vũ,Thứ Tư,"[1, 2, 3]",V,A302,"18->22,24,25,29->31",0
+Quản trị dự án phần mềm,2,Tiếng Anh,,,,TS.Nguyễn Quang Vũ,Thứ Năm,"[1, 2]",K,A111,"23->25,28->39",68
+Quản trị dự án phần mềm,3,Tiếng Việt,,,,TS.Nguyễn Quang Vũ,Thứ Năm,"[3, 4]",K,A111,"23->25,28->39",68
+Quản trị dự án phần mềm,4,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Tư,"[1, 2]",K,A312,"24,25,28->39,41",68
+Quản trị dự án phần mềm,5,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Tư,"[3, 4]",K,A312,"24,25,28->39,41",68
+Quản trị dự án phần mềm,6,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Sáu,"[1, 2]",K,A313,"23->25,28->39",68
+Quản trị dự án phần mềm,7,Tiếng Việt,,,,ThS.Võ Văn Lường,Thứ Sáu,"[3, 4]",K,A313,"23->25,28->39",68
+Quản trị đấu thầu dự án,1,Tiếng Việt,,,,ThS.Đoàn Xuân Bích,Thứ Sáu,"[1, 2, 3, 4]",K,A103,"23->25,29->39",40
+Quản trị học,1,Tiếng Anh,,,,TS.Lê Hà Như Thảo,Thứ Tư,"[1, 2, 3]",K,A111,"29->39,41->44",60
+Quản trị học,2,Tiếng Anh,,,,ThS.Huỳnh Bá Thúy Diệu,Thứ Sáu,"[1, 2, 3]",K,A305,29->43,60
+Quản trị học,3,Tiếng Anh,,,,ThS.Huỳnh Bá Thúy Diệu,Thứ Ba,"[1, 2, 3]",K,A313,29->43,60
+Quản trị học,4,Tiếng Việt,,,,ThS.Nguyễn Linh Giang,Thứ Sáu,"[6, 7, 8]",K,A214,29->43,66
+Quản trị học,5,Tiếng Việt,,,,ThS.Trần Ngọc Phương Thảo,Thứ Hai,"[6, 7, 8]",K,A307,29->43,66
+Quản trị học,6,Tiếng Việt,,,,ThS.Vũ Thành Nhân,Thứ Ba,"[1, 2, 3]",K,A314,29->43,66
+Quản trị học,7,Tiếng Việt,,,,TS.Đặng Vinh,Thứ Ba,"[6, 7, 8]",K,A311,29->43,66
+Quản trị mạng,1,Tiếng Việt,,,,ThS.Lê Tự Thanh,Thứ Sáu,"[6, 7, 8, 9]",K,B306,"24,25,28->40",72
+Quản trị ngân hàng thương mại,1,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh My,Thứ Tư,"[8, 9]",K,A111,"24,25,28->39,41",60
+Quản trị nguồn nhân lực,1,Tiếng Anh,,,,ThS.Trương Thị Viên,Thứ Năm,"[1, 2, 3]",K,A213,"23->25,28->39",50
+Quản trị nguồn nhân lực,2,Tiếng Việt,,,,TS.Nguyễn Thị Thu Đến,Thứ Ba,"[6, 7, 8]",V,A304,"23->25,29->40",65
+Quản trị nguồn nhân lực,3,Tiếng Việt,,,,TS.Nguyễn Thị Thu Đến,Thứ Ba,"[1, 2, 3]",K,A213,"23->25,29->40",65
+Quản trị nguồn nhân lực,4,Tiếng Việt,,,,ThS.Đinh Nguyễn Khánh Phương,Thứ Hai,"[6, 7, 8]",V,A206,"23->25,29->40",65
+Quản trị nguồn nhân lực,5,Tiếng Việt,,,,TS.Đặng Vinh,Thứ Sáu,"[1, 2, 3]",V,A403,"23->25,28->39",65
+Quản trị nguồn nhân lực,6,Tiếng Việt,,,,TS.Đặng Vinh,Thứ Năm,"[1, 2, 3]",K,A212,"23->25,28->39",65
+Quản trị nguồn nhân lực,7,Tiếng Việt,,,,TS.Đặng Vinh,Thứ Năm,"[6, 7, 8]",K,A207,"23->25,28->39",65
+Quản trị nguồn nhân lực,8,Tiếng Việt,,,,TS.Nguyễn Thanh Hoài,Thứ Hai,"[1, 2, 3]",V,A206,"23->25,29->40",65
+Quản trị nguyên vật liệu,1,Tiếng Việt,,,,ThS.Nguyễn Ngọc Thảo Vy,Thứ Hai,"[6, 7]",K,A113,"23->25,29->40",65
+Quản trị nguyên vật liệu,2,Tiếng Việt,,,,ThS.Nguyễn Ngọc Thảo Vy,Thứ Hai,"[8, 9]",K,A113,"23->25,29->40",65
+Quản trị quan hệ khách hàng,1,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh Hà,Thứ Hai,"[6, 7, 8]",V,A209,"23->25,29->38",40
+Quản trị quan hệ khách hàng,2,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh Hà,Thứ Hai,"[1, 2, 3]",V,A302,"23->25,29->38",65
+Quản trị rủi ro tài chính,1,Tiếng Việt,,,,TS.Nguyễn Thị Thanh Huyền,Thứ Tư,"[6, 7]",K,A113,"24,25,28->39,41",60
+Quản trị tác nghiệp thương mại điện tử,1,Tiếng Anh,,,,TS.Văn Hùng Trọng,Thứ Năm,"[6, 7, 8]",V,A209,"23->25,29->38",40
+Quản trị tác nghiệp thương mại điện tử,2,Tiếng Việt,,,,TS.Nguyễn Thị Thanh Huyền,Thứ Tư,"[1, 2, 3]",V,A206,"24,25,29->39",65
+Quản trị tài chính,1,Tiếng Anh,,,,TS.Lê Hà Như Thảo,Thứ Sáu,"[1, 2, 3]",K,A207,"23->25,28->39",60
+Quản trị tài chính,2,Tiếng Việt,,,,.,Thứ Hai,"[1, 2, 3]",(Chọn),,"23->25,29->40",0
+Quản trị tài chính,3,Tiếng Việt,,,,TS.Nguyễn Thị Thu Đến,Thứ Sáu,"[6, 7, 8]",K,A314,"23->25,28->39",65
+Quản trị tài chính,4,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh My,Thứ Ba,"[1, 2, 3]",V,A303,"23->25,29->40",65
+Quản trị tài chính,5,Tiếng Việt,,,,ThS.Huỳnh Bá Thúy Diệu,Thứ Năm,"[6, 7, 8]",V,A304,"23->25,28->39",65
+Quản trị tài chính,6,Tiếng Việt,,,,ThS.Nguyễn Thị Như Quỳnh,Thứ Ba,"[6, 7, 8]",V,A303,"23->25,29->40",65
+Quản trị tài chính,7,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh My,Thứ Tư,"[1, 2, 3]",V,A207,"24,25,28->39,41",65
+Quản trị thương hiệu,1,Tiếng Anh,,,,TS.Nguyễn Thanh Hoài,Thứ Hai,"[6, 7]",K,A114,"23->25,29->40",70
+Quản trị thương hiệu,2,Tiếng Việt,,,,ThS.Nguyễn Thị Kim Ánh,Thứ Tư,"[3, 4]",K,A212,"24,25,28->39,41",65
+Quản trị vận hành và nhà máy thông minh,1,Tiếng Việt,,,,TS.Trần Thiện Vũ,Thứ Hai,"[8, 9]",K,A214,"23->25,29->40",65
+Quản trị vận hành và nhà máy thông minh,2,Tiếng Việt,,,,TS.Trần Thiện Vũ,Thứ Hai,"[6, 7]",K,A214,"23->25,29->40",65
+Robot di động,1,Tiếng Việt,,,,TS.Dương Hữu Ái,Thứ Năm,"[1, 2, 3]",V,A402,"23->25,28->39",40
+Thị giác máy tính,1,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Năm,"[1, 2, 3, 4]",V,A212,"23->25,28->39",55
+Thị giác máy tính,2,Tiếng Việt,,,,TS.Phạm Nguyễn Minh Nhựt,Thứ Tư,"[1, 2, 3, 4]",V,A214,"24,25,28->39,41",55
+Thiết kế ấn phẩm báo chí,1,Tiếng Việt,,,,ThS.Nguyễn Thị Thanh Thúy,Thứ Tư,"[6, 7, 8]",V,A210,"24,25,28->39,41",60
+Thiết kế bao bì sản phẩm,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Sáu,"[1, 2, 3]",K,B301,"23->25,28->39",81
+Thiết kế FPGA/ASIC với Verilog,1,Tiếng Anh,,,,TS.Dương Ngọc Pháp,Thứ Hai,"[1, 2, 3, 4]",V,A214,"23->25,29->36,38->41",65
+Thiết kế FPGA/ASIC với Verilog,2,Tiếng Anh,,,,TS.Nguyễn Nhật Ân,Thứ Hai,"[6, 7, 8, 9]",V,A211,"23->25,29->36,38->41",65
+Thiết kế hình hiệu,1,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Ba,"[1, 2, 3, 4]",V,A210,"23->25,29->37",70
+Thiết kế hình hiệu,2,Tiếng Việt,,,,ThS.Phan Đăng Thiếu Hiệp,Thứ Hai,"[6, 7, 8, 9]",V,A210,"23->25,29->36,38",60
+Thiết kế IC số,1,Tiếng Anh,,,,TS.Dương Ngọc Pháp,Thứ Ba,"[6, 7, 8, 9]",V,A214,"23->25,29->40",40
+Thiết kế IC tương tự,1,Tiếng Việt,,,,ThS.Nguyễn Thị Huyền Trang,Thứ Ba,"[1, 2, 3, 4]",V,A402,"23->25,29->40",65
+Thiết kế IC tương tự,2,Tiếng Việt,,,,ThS.Hồ Anh  Trang,Thứ Bảy,"[1, 2, 3, 4]",K,A103,"23->25,28->39",65
+Thiết kế nhân vật 2 chiều,2,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Năm,"[6, 7, 8]",V,A210,"23->25,28->39",60
+Thiết kế phông nền phim Hoạt hình,1,Tiếng Việt,,,,ThS.Trần Thị Hạ Quyên,Thứ Sáu,"[1, 2, 3]",V,A211,"23->25,28->39",70
+Thiết kế Poster,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Tư,"[1, 2, 3]",K,B301,"24->25,28->40",60
+Thiết kế web,1,Tiếng Anh,,,,TS.Trần Văn Đại,Thứ Năm,"[1, 2, 3, 4, 5]",K,A207,"29->39,41->44",65
+Thiết kế web,10,Tiếng Anh,,,,TS.Trần Văn Đại,Thứ Tư,"[1, 2, 3, 4]",K,A301,"29->39,41->44",65
+Thiết kế web,11,Tiếng Việt,,,,ThS.Lương Khánh Tý,Thứ Hai,"[6, 7, 8, 9]",K,B303,29->43,65
+Thiết kế web,12,Tiếng Việt,,,,ThS.Lương Khánh Tý,Thứ Hai,"[1, 2, 3, 4]",K,B301,29->43,65
+Thiết kế web,2,Tiếng Anh,,,,TS.Trần Văn Đại,Thứ Năm,"[6, 7, 8, 9]",K,A305,"29->39,41->44",65
+Thiết kế web,3,Tiếng Việt,,,,TS.Nguyễn Văn  Bình,Thứ Tư,"[6, 7, 8, 9]",K,B305,"29->39,41->44",65
+Thiết kế web,4,Tiếng Việt,,,,TS.Nguyễn Văn  Bình,Thứ Hai,"[6, 7, 8, 9]",K,B302,29->43,65
+Thiết kế web,5,Tiếng Việt,,,,ThS.Đỗ Công Đức,Thứ Sáu,"[1, 2, 3, 4]",K,B304,29->43,65
+Thiết kế web,6,Tiếng Việt,,,,ThS.Đỗ Công Đức,Thứ Sáu,"[6, 7, 8, 9]",K,B304,29->43,65
+Thiết kế web,7,Tiếng Việt,,,,ThS.Đỗ Công Đức,Thứ Ba,"[6, 7, 8, 9]",K,A305,29->43,65
+Thiết kế web,8,Tiếng Việt,,,,ThS.Lương Khánh Tý,Thứ Năm,"[6, 7, 8, 9]",K,A307,"29->39,41->44",65
+Thiết kế web,9,Tiếng Việt,,,,ThS.Nguyễn Ngọc Huyền Trân,Thứ Ba,"[1, 2, 3, 4]",K,A307,29->43,65
+Thiết kế Website Thương mại điện tử 1,1,Tiếng Việt,,,,ThS.Lương Khánh Tý,Thứ Ba,"[1, 2, 3]",V,A403,"23->25,29->38",40
+Thiết kế Website Thương mại điện tử 1,2,Tiếng Việt,,,,ThS.Lê Viết Trương,Thứ Ba,"[6, 7, 8]",V,A302,"23->25,29->38",70
+"Thiết kế, phát triển và điều hành tour du lịch",1,Tiếng Việt,,,,ThS.Nguyễn Thị Thảo Nhi,Thứ Tư,"[1, 2, 3, 4]",V,A304,"24,25,28->39",60
+Thu thập và phân tích thông tin an ninh mạng,1,Tiếng Việt,,,,TS.Trần Thế Sơn,Thứ Tư,"[3, 4, 5]",K,B309,"24->25,29->39",60
+Thực tập doanh nghiệp,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"25,29->40",80
+Thực tập tốt nghiệp,1,Tiếng Việt,BA,,,Khoa.KTS _TMĐT,,[],Chưa xếp phòng,,"23->25,29->40",400
+Thực tập tốt nghiệp,,Tiếng Việt,IT,,,Khoa.KH MT,,[],(Chọn),,"25,29->40",80
+Thương mại điện tử,1,Tiếng Việt,,,,TS.Văn Hùng Trọng,Thứ Năm,"[1, 2, 3]",K,A110,"23->25,28->39",71
+Thương mại điện tử,2,Tiếng Việt,,,,TS.Võ Thị Thanh  Thảo,Thứ Ba,"[6, 7, 8]",V,A206,"23->25,29->40",71
+Tiếng Anh 1,1,Tiếng Việt,,,,TS.Lê Mai Anh,Thứ Hai,"[6, 7, 8, 9]",K,B106,29->40,50
+Tiếng Anh 1,2,Tiếng Việt,,,,TS.Lê Mai Anh,Thứ Ba,"[6, 7, 8, 9]",K,B106,29->40,50
+Tiếng Anh 1,3,Tiếng Việt,,,,TS.Lê Mai Anh,Thứ Tư,"[6, 7, 8, 9]",K,B106,"29->39,41",50
+Tiếng Anh 1,4,Tiếng Việt,,,,ThS.Phan Thị Hải Yến,Thứ Năm,"[1, 2, 3, 4]",K,B101,"29->39,41",50
+Tiếng Anh 2,1,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Năm,"[1, 2]",K,B103,"29->39,41->44",54
+Tiếng Anh 2,10,Tiếng Việt,,,,ThS.Hồ Phạm Xuân Phương,Thứ Ba,"[3, 4]",K,B102,29->43,54
+Tiếng Anh 2,11,Tiếng Việt,,,,ThS.Hồ Phạm Xuân Phương,Thứ Hai,"[1, 2]",K,B102,29->43,54
+Tiếng Anh 2,12,Tiếng Việt,,,,ThS.Hồ Phạm Xuân Phương,Thứ Hai,"[3, 4]",K,B102,29->43,54
+Tiếng Anh 2,13,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Sáu,"[1, 2]",K,B103,29->43,54
+Tiếng Anh 2,14,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Sáu,"[3, 4]",K,B103,29->43,54
+Tiếng Anh 2,15,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Sáu,"[6, 7]",K,B103,29->43,54
+Tiếng Anh 2,16,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Sáu,"[8, 9]",K,B103,29->43,54
+Tiếng Anh 2,17,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Sáu,"[1, 2]",K,B101,29->43,54
+Tiếng Anh 2,18,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Sáu,"[3, 4]",K,B101,29->43,54
+Tiếng Anh 2,19,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Sáu,"[6, 7]",K,B101,29->43,54
+Tiếng Anh 2,2,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Năm,"[3, 4]",K,B103,"29->39,41->44",54
+Tiếng Anh 2,20,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Sáu,"[8, 9]",K,B101,29->43,54
+Tiếng Anh 2,21,Tiếng Việt,,,,.,Thứ Hai,[],(Chọn),,29->43,0
+Tiếng Anh 2,22,Tiếng Việt,,,,TS.Nguyễn Thị Thu Hướng,Thứ Hai,"[1, 2, 3]",K,B103,29->38,54
+Tiếng Anh 2,3,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Năm,"[6, 7]",K,B103,"29->39,41->44",54
+Tiếng Anh 2,4,Tiếng Việt,,,,ThS.Lê Xuân Việt Hương,Thứ Năm,"[8, 9]",K,B103,"29->39,41->44",54
+Tiếng Anh 2,5,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Hai,"[1, 2]",K,B101,29->43,54
+Tiếng Anh 2,6,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Hai,"[3, 4]",K,B101,29->43,54
+Tiếng Anh 2,7,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Hai,"[6, 7]",K,B101,29->43,54
+Tiếng Anh 2,8,Tiếng Việt,,,,ThS.Nguyễn Thị Diệu Thanh,Thứ Hai,"[8, 9]",K,B101,29->43,54
+Tiếng Anh 2,9,Tiếng Việt,,,,ThS.Hồ Phạm Xuân Phương,Thứ Ba,"[1, 2]",K,B102,29->43,54
+Tiếng Anh 3,1,Tiếng Việt,,,,ThS.Phan Thị Hải Yến,Thứ Tư,"[1, 2]",K,B101,"24,25,28->39,41",55
+Tiếng Anh 3,2,Tiếng Việt,,,,ThS.Phan Thị Hải Yến,Thứ Tư,"[3, 4]",K,B101,"24,25,28->39,41",55
+Tiếng Anh 3,3,Tiếng Việt,,,,TS.Nguyễn Nữ Thùy Uyên,Thứ Năm,"[6, 7]",K,B101,"23->25,28->39",55
+Tiếng Anh 3,4,Tiếng Việt,,,,TS.Nguyễn Nữ Thùy Uyên,Thứ Năm,"[8, 9]",K,B101,"23->25,28->39",55
+Tiếng Anh 3,5,Tiếng Việt,,,,ThS.Trần Thị Thanh Nhã,Thứ Năm,"[1, 2]",K,B102,"23->25,28->39",0
+Tiếng Anh 3,6,Tiếng Việt,,,,ThS.Trần Thị Thanh Nhã,Thứ Năm,"[3, 4]",K,B102,"23->25,28->39",50
+Tiếng Anh 3,7,Tiếng Việt,,,,ThS.Chế Viết Xuân,Thứ Năm,"[6, 7]",K,B102,"23->25,28->39",55
+Tiếng Anh 3,8,Tiếng Việt,,,,ThS.Chế Viết Xuân,Thứ Năm,"[8, 9]",K,B102,"23->25,28->39",55
+Tiếng Anh 3,9,Tiếng Việt,,,,ThS.Bank Agribank,Thứ Bảy,"[1, 2, 3]",(Chọn),,"23->25,28->31,36->39",50
+Tiếng Anh chuyên ngành 2,1,Tiếng Việt,BA,,,ThS.Vũ Thành Nhân,Thứ Ba,"[6, 7, 8]",K,B102,29->41,50
+Tiếng Anh chuyên ngành 2,2,Tiếng Việt,BA,,,ThS.Vũ Thành Nhân,Thứ Tư,"[1, 2, 3]",K,B103,"29->39,41,42",50
+Tiếng Anh chuyên ngành 2,3,Tiếng Việt,BA,,,ThS.Vũ Thành Nhân,Thứ Tư,"[6, 7, 8]",K,B102,"29->39,41,42",50
+Tiếng Anh chuyên ngành 2,4,Tiếng Việt,BA,,,TS.Võ Thị Thanh  Thảo,Thứ Sáu,"[1, 2, 3]",K,B106,29->41,50
+Tiếng Anh chuyên ngành 2,5,Tiếng Việt,BA,,,ThS.Đinh Nguyễn Khánh Phương,Thứ Sáu,"[6, 7, 8]",K,A211,29->41,50
+Tiếng Anh chuyên ngành 2,6,Tiếng Việt,BA,,,ThS.Nguyễn Thị Thảo Nhi,Thứ Năm,"[1, 2, 3]",K,A211,"29->39,41,42",50
+Tiếng Anh chuyên ngành 2,7,Tiếng Việt,BA,,,ThS.Nguyễn Thị Thảo Nhi,Thứ Năm,"[6, 7, 8]",K,B107,"29->39,41,42",50
+Tiếng Anh chuyên ngành 2,8,Tiếng Việt,BA,,,TS.Trần Thiện Vũ,Thứ Hai,"[1, 2, 3]",K,A211,29->41,50
+Tiếng Anh chuyên ngành 2,9,Tiếng Việt,BA,,,ThS.Bùi Trần Huân,Thứ Ba,"[1, 2, 3]",K,B106,29->41,50
+Tiếng Anh chuyên ngành 2,1,Tiếng Việt,CE,,"GCE,CE,GIC (1)",ThS.Nguyễn Thị Huyền Trang,Thứ Hai,"[6, 7, 8]",K,B103,29->43,48
+Tiếng Anh chuyên ngành 2,2,Tiếng Việt,CE,,"GCE,CE,GIC (2)",ThS.Nguyễn Thị Huyền Trang,Thứ Hai,"[1, 2, 3]",K,B107,29->43,48
+Tiếng Anh chuyên ngành 2,3,Tiếng Việt,CE,,"GCE,CE,GIC (3)",TS.Phan Thị Lan Anh,Thứ Sáu,"[1, 2, 3]",K,B107,29->43,48
+Tiếng Anh chuyên ngành 2,4,Tiếng Việt,CE,,"GCE,CE,GIC (4)",TS.Phan Thị Lan Anh,Thứ Sáu,"[6, 7, 8]",K,A212,29->43,48
+Tiếng Anh chuyên ngành 2,1,Tiếng Việt,IT,,,ThS.Hà Thị Minh Phương,Thứ Hai,"[6, 7, 8]",K,B107,29->43,50
+Tiếng Anh chuyên ngành 2,10,Tiếng Việt,IT,,,TS.Nguyễn Văn Lợi,Thứ Hai,"[6, 7, 8]",K,A211,29->43,50
+Tiếng Anh chuyên ngành 2,11,Tiếng Việt,IT,,,TS.Đặng Đại  Thọ,Thứ Tư,"[1, 2, 3]",K,A215,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,12,Tiếng Việt,IT,,,TS.Đặng Đại  Thọ,Thứ Tư,"[6, 7, 8]",K,B103,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,13,Tiếng Việt,IT,,,TS.Đặng Đại  Thọ,Thứ Sáu,"[6, 7, 8]",K,B107,29->43,50
+Tiếng Anh chuyên ngành 2,14,Tiếng Việt,IT,,,TS.Đặng Đại  Thọ,Thứ Ba,"[6, 7, 8]",K,B107,29->43,50
+Tiếng Anh chuyên ngành 2,15,Tiếng Việt,IT,,,TS.Nguyễn Văn Lợi,Thứ Tư,"[1, 2, 3]",K,B107,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,16,Tiếng Việt,IT,,,ThS.Nguyễn Đỗ Công Pháp,Thứ Năm,"[6, 7, 8]",K,A211,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,17,Tiếng Việt,IT,,,ThS.Nguyễn Đỗ Công Pháp,Thứ Năm,"[1, 2, 3]",K,B107,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,18,Tiếng Việt,IT,,,TS.Nguyễn Sĩ Thìn,Thứ Sáu,"[1, 2, 3]",K,A211,29->43,50
+Tiếng Anh chuyên ngành 2,2,Tiếng Việt,IT,,,TS.Nguyễn Văn Lợi,Thứ Ba,"[1, 2, 3]",K,B107,29->43,50
+Tiếng Anh chuyên ngành 2,3,Tiếng Việt,IT,,,TS.Nguyễn Sĩ Thìn,Thứ Ba,"[1, 2, 3]",K,A211,29->43,50
+Tiếng Anh chuyên ngành 2,4,Tiếng Việt,IT,,,ThS.Mai Lam,Thứ Hai,"[1, 2, 3]",K,A212,29->43,50
+Tiếng Anh chuyên ngành 2,5,Tiếng Việt,IT,,,ThS.Mai Lam,Thứ Tư,"[1, 2, 3]",K,B106,"29->39,41->44",50
+Tiếng Anh chuyên ngành 2,6,Tiếng Việt,IT,,,ThS.Hà Thị Minh Phương,Thứ Sáu,"[6, 7, 8]",K,B106,29->43,50
+Tiếng Anh chuyên ngành 2,7,Tiếng Việt,IT,,,TS.Nguyễn Văn Lợi,Thứ Ba,"[6, 7, 8]",K,B103,29->43,50
+Tiếng Anh chuyên ngành 2,8,Tiếng Việt,IT,,,TS.Lý Quỳnh Trân,Thứ Sáu,"[1, 2, 3]",K,A212,29->43,50
+Tiếng Anh chuyên ngành 2,9,Tiếng Việt,IT,,,TS.Lý Quỳnh Trân,Thứ Hai,"[1, 2, 3]",K,A213,29->43,50
+Tiếng Anh nâng cao 1,1,Tiếng Việt,,,,ThS.Nguyễn Thị Tuyết,Thứ Ba,"[1, 2]",K,B103,"23->25,29->40",60
+Tiếng Anh nâng cao 1,2,Tiếng Việt,,,,ThS.Nguyễn Thị Tuyết,Thứ Ba,"[3, 4]",K,B103,"23->25,29->40",60
+Tiếng Anh nâng cao 1,3,Tiếng Việt,,,,ThS.Nguyễn Thị Tuyết,Thứ Ba,"[6, 7]",K,B101,"23->25,29->40",60
+Tiếng Anh nâng cao 1,4,Tiếng Việt,,,,ThS.Nguyễn Thị Tuyết,Thứ Ba,"[8, 9]",K,B101,"23->25,29->40",60
+Tiếng Anh nâng cao 1,5,Tiếng Việt,,,,ThS.Võ Thị Thanh Ngà,Thứ Năm,"[6, 7]",K,B106,"23->25,28->39",60
+Tiếng Anh nâng cao 1,6,Tiếng Việt,,,,ThS.Võ Thị Thanh Ngà,Thứ Năm,"[8, 9]",K,B106,"23->25,28->39",60
+Tiếng anh nâng cao 1,7,Tiếng Việt,,,,ThS.Phan Thị Hồng Việt,Thứ Hai,"[6, 7]",K,A312,"23->25,29->40",60
+Tiếng Anh nâng cao 2,1,Tiếng Việt,,,,ThS.Phạm Trần Mộc Miêng,Thứ Hai,"[1, 2]",K,B106,"23->25,29->40",55
+Tiếng Anh nâng cao 2,10,Tiếng Việt,,,,TS.Trần Thị Thùy Liên,Thứ Sáu,"[8, 9]",K,B102,"23->25,28->39",55
+Tiếng Anh nâng cao 2,11,Tiếng Việt,,,,TS.Trần Thị Thùy Liên,Thứ Sáu,"[3, 4]",K,A315,"23->25,28->39",55
+Tiếng Anh nâng cao 2,12,Tiếng Việt,,,,TS.Trần Thị Thùy Liên,Thứ Sáu,"[1, 2]",K,A315,"23->25,28->39",55
+Tiếng Anh nâng cao 2,2,Tiếng Việt,,,,ThS.Phạm Trần Mộc Miêng,Thứ Hai,"[3, 4]",K,B106,"23->25,29->40",55
+Tiếng Anh nâng cao 2,3,Tiếng Việt,,,,ThS.Phạm Trần Mộc Miêng,Thứ Ba,"[1, 2]",K,B101,"23->25,29->40",55
+Tiếng Anh nâng cao 2,4,Tiếng Việt,,,,ThS.Phạm Trần Mộc Miêng,Thứ Ba,"[3, 4]",K,B101,"23->25,29->40",55
+Tiếng Anh nâng cao 2,5,Tiếng Việt,,,,ThS.Phan Thị Hồng Việt,Thứ Năm,"[1, 2]",K,B106,"23->25,28->39",55
+Tiếng Anh nâng cao 2,6,Tiếng Việt,,,,ThS.Phan Thị Hồng Việt,Thứ Năm,"[3, 4]",K,B106,"23->25,28->39",55
+Tiếng Anh nâng cao 2,7,Tiếng Việt,,,,ThS.Phan Thị Hồng Việt,Thứ Tư,"[6, 7]",K,B101,"24,25,28->39,41",55
+Tiếng Anh nâng cao 2,8,Tiếng Việt,,,,ThS.Phan Thị Hồng Việt,Thứ Tư,"[8, 9]",K,B101,"24,25,28->39,41",55
+Tiếng Anh nâng cao 2,9,Tiếng Việt,,,,TS.Trần Thị Thùy Liên,Thứ Sáu,"[6, 7]",K,B102,"23->25,28->39",55
+Tiếng Anh nâng cao 4,1,Tiếng Việt,,,,ThS.Lê Thị Kim Tuyến,Thứ Hai,"[6, 7]",K,B102,"23->25,29->40",60
+Tiếng Anh nâng cao 4,2,Tiếng Việt,,,,ThS.Lê Thị Kim Tuyến,Thứ Hai,"[8, 9]",K,B102,"23->25,29->40",60
+Tiếng Anh nâng cao 4,3,Tiếng Việt,,,,ThS.Lê Thị Kim Tuyến,Thứ Tư,"[1, 2]",K,B102,"24,25,28->39,41",60
+Tiếng Anh nâng cao 4,4,Tiếng Việt,,,,ThS.Lê Thị Kim Tuyến,Thứ Tư,"[3, 4]",K,B102,"24,25,28->39,41",60
+Tiếng Anh nâng cao 4,5,Tiếng Việt,,,,ThS.Võ Thị Thanh Ngà,Thứ Sáu,"[3, 4]",K,B102,"23->25,28->39",60
+Tiếng Anh nâng cao 4,6,Tiếng Việt,,,,ThS.Võ Thị Thanh Ngà,Thứ Sáu,"[1, 2]",K,B102,"23->25,28->39",60
+Tiếng Hàn 1,1,Tiếng Việt,,,,ThS.Nguyễn Hà Phương,Thứ Tư,"[1, 2]",K,A315,"29->39,41->44",50
+Tiếng Hàn 1,2,Tiếng Việt,,,,ThS.Nguyễn Hà Phương,Thứ Tư,"[3, 4]",K,A315,"29->39,41->44",50
+Tiếng Hàn doanh nghiệp 2,1,Tiếng Việt,,,,ThS.Lê Thị Thanh,Thứ Hai,"[1, 2, 3]",K,A105,"23->25,28->41",25
+Tiếng Hàn doanh nghiệp 2,1,Tiếng Việt,,,,ThS.Lê Thị Thanh,Thứ Năm,"[1, 2, 3]",K,A105 (P. tiếng Hàn),"23->25,28->39",25
+Tiếng Hàn doanh nghiệp 2,2,Tiếng Việt,,,,ThS.Lê Thị Thanh,Thứ Tư,"[1, 2, 3]",K,A105,"24,25,28->39,41",35
+Tiếng Hàn doanh nghiệp 2,2,Tiếng Việt,,,,ThS.Lê Thị Thanh,Thứ Sáu,"[1, 2, 3]",K,A105,"23->25,28->41",35
+Tiếng Hàn doanh nghiệp 4,1,Tiếng Việt,,,,ThS.Nguyễn Hà Phương,Thứ Hai,"[6, 7, 8]",K,A105,"18->25,29,30",0
+Tiếng Hàn doanh nghiệp 4,1,Tiếng Việt,,,,ThS.Nguyễn Hà Phương,Thứ Năm,"[6, 7, 8]",K,A105,"18->25,29,30",0
+Tiếng Nhật 1,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Tư,"[6, 7, 8]",K,A201,"24,25,28->39,41",40
+Tiếng Nhật 1,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Sáu,"[6, 7, 8]",K,A201,"23->25,28->41",40
+Tiếng Nhật 1,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Ba,"[6, 7, 8]",K,A201,"23->25,28->41",40
+Tiếng Nhật 1,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Hai,"[6, 7, 8]",K,A201,"23->25,28->41",40
+Tiếng Nhật 1,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Tư,"[1, 2, 3]",K,A201,"24,25,28->39,41",40
+Tiếng Nhật 1,2,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Năm,"[1, 2, 3]",K,A201,"23->25,28->39,41",40
+Tiếng Nhật 4,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Hai,"[1, 2, 3]",K,A201,"23->25,28->41",40
+Tiếng Nhật 4,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Ba,"[1, 2, 3]",K,A201,"23->25,28->41",40
+Tiếng Nhật 4,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Sáu,"[1, 2, 3]",K,A201,"23->25,28->41",40
+Tiếng nhật tăng cường,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Tư,"[6, 7, 8]",K,A203,"18->22,24,25,28->31",30
+Tiếng nhật tăng cường,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Năm,"[6, 7, 8]",K,A203,"18->25,28->31",30
+Tiếng nhật tăng cường,1,Tiếng Việt,,,,ThS.Nguyễn Thị Mai Phương,Thứ Sáu,"[6, 7, 8]",K,A203,"18->25,28->31",30
+Tín hiệu và hệ thống,1,Tiếng Việt,,,,TS.Dương Hữu Ái,Thứ Tư,"[1, 2, 3]",V,A209,"24,25,28->39,41",60
+Tổ chức sự kiện du lịch,1,Tiếng Việt,,,,ThS.Nguyễn Lê Ngọc Trâm,Thứ Năm,"[1, 2, 3]",V,A301,"23->25,28->39",60
+Toán rời rạc,1,Tiếng Anh,,,,TS.Đặng Đại  Thọ,Thứ Hai,"[3, 4]",K,A214,"23->25,29->40",67
+Toán rời rạc,10,Tiếng Việt,,,,ThS.Đặng Thị Kim Ngân,Thứ Hai,"[3, 4]",K,C205,"23->25,29->40",80
+Toán rời rạc,11,Tiếng Việt,,,,ThS.Nguyễn Ngọc Huyền Trân,Thứ Hai,"[6, 7]",K,A111,"23->25,29->40",67
+Toán rời rạc,12,Tiếng Việt,,,,ThS.Nguyễn Ngọc Huyền Trân,Thứ Hai,"[8, 9]",K,A111,"23->25,29->40",67
+Toán rời rạc,2,Tiếng Anh,,,,TS.Đặng Đại  Thọ,Thứ Hai,"[1, 2]",K,A214,"23->25,29->40",67
+Toán rời rạc,3,Tiếng Việt,,,,TS.Đặng Đại  Thọ,Thứ Năm,"[3, 4]",K,A113,"23->25,28->39",67
+Toán rời rạc,4,Tiếng Việt,,,,TS.Đặng Đại  Thọ,Thứ Năm,"[1, 2]",K,A113,"23->25,28->39",67
+Toán rời rạc,5,Tiếng Việt,,,,ThS.Đặng Thị Kim Ngân,Thứ Hai,"[8, 9]",K,A112,"23->25,29->40",67
+Toán rời rạc,6,Tiếng Việt,,,,ThS.Đặng Thị Kim Ngân,Thứ Hai,"[6, 7]",K,A112,"23->25,29->40",67
+Toán rời rạc,7,Tiếng Việt,,,,ThS.Đặng Thị Kim Ngân,Thứ Tư,"[8, 9]",K,A213,"24,25,28->39,41",67
+Toán rời rạc,8,Tiếng Việt,,,,ThS.Đặng Thị Kim Ngân,Thứ Tư,"[6, 7]",K,A213,"24,25,28->39,41",67
+Toán rời rạc,9,Tiếng Việt,,,,TS.Đặng Đại  Thọ,Thứ Sáu,"[3, 4]",K,A215,"23->25,28->39",67
+Trí tuệ nhân tạo,1,Tiếng Việt,,,,TS.Lê Thị Thu Nga,Thứ Tư,"[6, 7, 8, 9]",K,A205,"24,25,28->39,41",70
+Triết học Mác - Lênin,1,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Năm,"[6, 7, 8]",K,C206,"23->25,28->39",69
+Triết học Mác - Lênin,2,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Tư,"[1, 2, 3]",K,C205,"24,25,28->39,41",69
+Triết học Mác - Lênin,3,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Sáu,"[6, 7, 8]",V,A207,"23->25,28->39",69
+Triết học Mác - Lênin,4,Tiếng Việt,,,,.,Thứ Sáu,"[6, 7, 8]",V,A209,"23->25,28->39",0
+Triết học Mác - Lênin,5,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Ba,"[1, 2, 3]",K,C206,"23->25,29->40",69
+Triết học Mác - Lênin,6,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Năm,"[1, 2, 3]",V,A403,"23->25,28->39",69
+Triết học Mác - Lênin,7,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Năm,"[6, 7, 8]",K,C205,"23->25,28->39",69
+Triết học Mác - Lênin,8,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Hai,"[6, 7, 8]",K,C204,"23->25,29->40",69
+Triết học Mác - Lênin,9,Tiếng Việt,,,,ThS.Trần Văn Thái,Thứ Hai,"[1, 2, 3]",V,A304,"23->25,29->40",69
+Trực quan hóa dữ liệu,1,Tiếng Việt,,,,TS.Nguyễn Thanh,Thứ Ba,"[6, 7, 8]",V,A212,"23->25,29->40",65
+Truyền thông Marketing tích hợp cơ bản,1,Tiếng Anh,,,,TS.Ngô Hải Quỳnh,Thứ Năm,"[3, 4]",K,A114,"23->25,28->39",40
+Truyền thông Marketing tích hợp cơ bản,2,Tiếng Việt,,,,ThS.Nguyễn Thị Khánh Hà,Thứ Tư,"[6, 7]",K,A111,"24,25,28->39,41",70
+Tư tưởng Hồ Chí Minh,1,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Năm,"[1, 2]",K,C106,"23->25,28->39",78
+Tư tưởng Hồ Chí Minh,2,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Hai,"[6, 7]",K,C106,"23->25,29->40",78
+Tư tưởng Hồ Chí Minh,3,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Năm,"[3, 4]",K,C106,"23->25,28->39",78
+Tư tưởng Hồ Chí Minh,4,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Hai,"[1, 2]",K,C206,"23->25,29->40",78
+Tư tưởng Hồ Chí Minh,5,Tiếng Việt,,,,TS.Dương Thị Phượng,Thứ Hai,"[8, 9]",K,C106,"23->25,29->40",78
+Tư tưởng Hồ Chí Minh,6,Tiếng Việt,,,,.,Thứ Sáu,"[3, 4]",(Chọn),,"24,25,28->39,41",0
+Tuyến điểm du lịch Việt Nam,2,Tiếng Việt,,,,ThS.Nguyễn Thị Thảo Nhi,Thứ Tư,"[6, 7]",K,A215,"24,25,28->39,41",60
+Ứng dụng phần mềm tài chính,1,Tiếng Việt,,,,ThS.Lương Thủy Tiên,Thứ Hai,"[6, 7, 8]",V,A301,"23->25,29->38",60
+Văn hóa du lịch,3,Tiếng Việt,,,,ThS.Nguyễn Lê Ngọc Trâm,Thứ Sáu,"[1, 2, 3]",K,A205,"23->25,28->39",60
+Vi điều khiển,1,Tiếng Anh,,,,TS.Nguyễn Vũ Anh Quang,Thứ Sáu,"[1, 2, 3, 4]",K,A303,"23->25,28->39",67
+Vi điều khiển,10,Tiếng Việt,,,,TS.Phan Thị Lan Anh,Thứ Hai,"[1, 2, 3, 4]",K,B307,"23->25,29->40",67
+Vi điều khiển,11,Tiếng Anh,,,,TS.Dương Ngọc Pháp,Thứ Năm,"[1, 2, 3, 4]",K,B304,"23->25,28->39",67
+Vi điều khiển,12,Tiếng Anh,,,,TS.Dương Ngọc Pháp,Thứ Năm,"[6, 7, 8, 9]",K,A301,"23->25,28->39",67
+Vi điều khiển,13,Tiếng Anh,,,,TS.Nguyễn Nhật Ân,Thứ Tư,"[1, 2, 3, 4]",K,B303,"24,25,28->39,41",67
+Vi điều khiển,14,Tiếng Anh,,,,TS.Nguyễn Nhật Ân,Thứ Tư,"[6, 7, 8, 9]",K,B303,"24,25,28->39,41",67
+Vi điều khiển,15,Tiếng Việt,,,,ThS.Trần Thị Trà Vinh,Thứ Hai,"[6, 7, 8, 9]",V,A304,"23->25,29->40",67
+Vi điều khiển,2,Tiếng Anh,,,,TS.Nguyễn Vũ Anh Quang,Thứ Sáu,"[6, 7, 8, 9]",K,B302,"23->25,28->39",67
+Vi điều khiển,3,Tiếng Anh,,,,TS.Vương Công Đạt,Thứ Tư,"[1, 2, 3, 4]",K,B302,"24,25,28->39,41",67
+Vi điều khiển,4,Tiếng Việt,,,,ThS.Trần Thị Trà Vinh,Thứ Tư,"[6, 7, 8, 9]",K,A207,"24,25,28->39,41",67
+Vi điều khiển,5,Tiếng Việt,,,,ThS.Phan Thị Quỳnh Hương,Thứ Ba,"[6, 7, 8, 9]",K,B305,"23->25,29->40",67
+Vi điều khiển,6,Tiếng Việt,,,,ThS.Phan Thị Quỳnh Hương,Thứ Ba,"[1, 2, 3, 4]",K,A207,"23->25,29->40",67
+Vi điều khiển,7,Tiếng Việt,,,,ThS.Nguyễn Thị Huyền Trang,Thứ Năm,"[1, 2, 3, 4]",K,A101,"23->25,28->39",67
+Vi điều khiển,8,Tiếng Việt,,,,ThS.Nguyễn Thị Huyền Trang,Thứ Ba,"[6, 7, 8, 9]",K,B306,"23->25,29->40",67
+Vi điều khiển,9,Tiếng Anh,,,,TS.Phan Thị Lan Anh,Thứ Hai,"[6, 7, 8, 9]",V,A303,"23->25,29->40",67
+Vi xử lý,1,Tiếng Việt,,,,ThS.Nguyễn Đức  Phước,Thứ Bảy,"[6, 7, 8, 9]",K,A114,32->35,40
+Vi xử lý,1,Tiếng Việt,,,,ThS.Phan Thị Quỳnh Hương,Thứ Sáu,"[6, 7, 8, 9]",V,A303,"23->25,28->31,36->39",40
+Xác suất thống kê,1,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Ba,"[3, 4]",K,A112,"23->25,29->40",65
+Xác suất thống kê,10,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Sáu,"[3, 4]",K,C105,"23->25,28->39",70
+Xác suất thống kê,11,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Hai,"[6, 7]",K,A110,"23->25,29->40",67
+Xác suất thống kê,12,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Hai,"[8, 9]",K,A110,"23->25,29->40",67
+Xác suất thống kê,13,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Năm,"[6, 7]",K,A214,"29->39,41->44",67
+Xác suất thống kê,14,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Năm,"[8, 9]",K,A214,"29->39,41->44",67
+Xác suất thống kê,15,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Năm,"[3, 4]",K,A215,"29->39,41->44",67
+Xác suất thống kê,16,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Ba,"[6, 7]",K,A113,29->43,67
+Xác suất thống kê,17,Tiếng Việt,,,,ThS.Hồ Thị Hồng Liên,Thứ Ba,"[8, 9]",K,A113,29->43,67
+Xác suất thống kê,2,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Ba,"[1, 2]",K,A112,"23->25,29->40",67
+Xác suất thống kê,3,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Ba,"[8, 9]",K,A112,"23->25,29->40",67
+Xác suất thống kê,4,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Ba,"[6, 7]",K,A112,"23->25,29->40",67
+Xác suất thống kê,5,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Sáu,"[8, 9]",K,A110,"23->25,28->39",67
+Xác suất thống kê,6,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Sáu,"[6, 7]",K,A110,"23->25,28->39",67
+Xác suất thống kê,7,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Tư,"[3, 4]",K,A213,"24,25,28->39,41",67
+Xác suất thống kê,8,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Sáu,"[1, 2]",K,A112,"23->25,28->39",67
+Xác suất thống kê,9,Tiếng Việt,,,,ThS.Trần Thị Bích Hòa,Thứ Tư,"[1, 2]",K,A213,"24,25,28->39,41",67
+Xử lý ảnh cơ bản,1,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Ba,"[1, 2, 3]",V,A405,"23->25,29->40",60
+Xử lý ảnh cơ bản,2,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Ba,"[6, 7, 8]",V,A207,"23->25,29->40",60
+Xử lý ảnh cơ bản,3,Tiếng Việt,,,,ThS.Trần Thị Thúy Ngọc,Thứ Hai,"[1, 2, 3]",V,A405,"23->25,29->40",65
+Xử lý ngôn ngữ tự nhiên,1,Tiếng Anh,,,,PGS.TS.Huỳnh Công  Pháp,Thứ Tư,"[3, 4, 5]",K,A103,"24->25,29->39",66
+Xử lý ngôn ngữ tự nhiên,2,Tiếng Việt,,,,TS.Nguyễn Văn  Bình,Thứ Sáu,"[6, 7, 8]",V,A302,"23->25,29->38",66
+Xử lý tín hiệu số,1,Tiếng Việt,,,,TS.Dương Hữu Ái,Thứ Ba,"[8, 9]",K,A313,"23->25,29->40",53
+Xử lý tín hiệu số,2,Tiếng Anh,,,,TS.Dương Ngọc Pháp,Thứ Tư,"[6, 7]",K,A314,"24,25,28->39,41",53

@@ -46,11 +46,6 @@ search:
   service:
     url: http://localhost:8082
 
-# Data Processor Service URL (Python microservice for process_classes / process_course)
-data:
-  processor:
-    url: http://localhost:5002
-
 # Scheduling Service URL (VKU-Schedule-SERVER-NSGA2). After a timetable import, User Service
 # posts the rows to {url}/internal/classes/import, which replaces MongoDB ly_courses.
 # Leave empty to skip the sync.

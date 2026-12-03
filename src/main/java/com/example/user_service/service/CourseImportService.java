@@ -1,27 +1,24 @@
 package com.example.user_service.service;
 
 import com.example.user_service.entity.*;
+import com.example.user_service.importer.CourseCatalog;
+import com.example.user_service.importer.CourseCatalogExcelParser;
 import com.example.user_service.repository.*;
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.client.RestTemplate;
 import org.springframework.web.multipart.MultipartFile;
-import java.io.File;
-import java.nio.file.Files;
-import java.nio.file.Path;
-import java.nio.file.StandardCopyOption;
-import java.util.Iterator;
+
+import java.io.InputStream;
 import java.util.Map;
 
 @Service
 @RequiredArgsConstructor
 public class CourseImportService {
 
-    private final PythonScriptService pythonScriptService;
+    private final CourseCatalogExcelParser catalogParser;
     private final AcademicYearRepository academicYearRepository;
     private final SemesterRepository semesterRepository;
     private final CohortRepository cohortRepository;
@@ -34,33 +31,18 @@ public class CourseImportService {
 
     @Transactional
     public int importCourses(MultipartFile file) throws Exception {
-        // Get original file extension
-        String originalFilename = file.getOriginalFilename();
-        String extension = originalFilename != null && originalFilename.contains(".") 
-            ? originalFilename.substring(originalFilename.lastIndexOf("."))
-            : ".xlsx";
-        
-        // Save uploaded file temporarily
-        Path tempInput = Files.createTempFile("course_input_", extension);
-        Files.copy(file.getInputStream(), tempInput, StandardCopyOption.REPLACE_EXISTING);
-
-        // Process with Python script
-        Path tempOutput = Files.createTempFile("course_output_", ".json");
-        pythonScriptService.executeScript("process_course.py", 
-            tempInput.toString(), 
-            tempOutput.toString());
-
-        // Read JSON output
-        ObjectMapper mapper = new ObjectMapper();
-        JsonNode root = mapper.readTree(tempOutput.toFile());
+        CourseCatalog catalog;
+        try (InputStream in = file.getInputStream()) {
+            catalog = catalogParser.parse(in);
+        }
 
         // Delete all old data before importing new data
         deleteAllCourseData();
-        
+
         // Clear Elasticsearch index
         clearElasticsearchIndex();
 
-        String academicYearName = root.get("academic_year").asText();
+        String academicYearName = catalog.academicYear();
         AcademicYear academicYear = academicYearRepository.findByYearName(academicYearName)
             .orElseGet(() -> {
                 AcademicYear ay = new AcademicYear();
@@ -69,13 +51,8 @@ public class CourseImportService {
             });
 
         int count = 0;
-        JsonNode semesters = root.get("semesters");
-        Iterator<Map.Entry<String, JsonNode>> semesterFields = semesters.fields();
-        
-        while (semesterFields.hasNext()) {
-            Map.Entry<String, JsonNode> semesterEntry = semesterFields.next();
+        for (var semesterEntry : catalog.semesters().entrySet()) {
             String semesterName = semesterEntry.getKey();
-            
             Semester semester = semesterRepository.findBySemesterNameAndAcademicYear(semesterName, academicYear)
                 .orElseGet(() -> {
                     Semester s = new Semester();
@@ -84,13 +61,8 @@ public class CourseImportService {
                     return semesterRepository.save(s);
                 });
 
-            JsonNode cohorts = semesterEntry.getValue();
-            Iterator<Map.Entry<String, JsonNode>> cohortFields = cohorts.fields();
-            
-            while (cohortFields.hasNext()) {
-                Map.Entry<String, JsonNode> cohortEntry = cohortFields.next();
+            for (var cohortEntry : semesterEntry.getValue().entrySet()) {
                 String cohortCode = cohortEntry.getKey();
-                
                 Cohort cohort = cohortRepository.findByCohortCodeAndSemester(cohortCode, semester)
                     .orElseGet(() -> {
                         Cohort c = new Cohort();
@@ -99,13 +71,8 @@ public class CourseImportService {
                         return cohortRepository.save(c);
                     });
 
-                JsonNode classes = cohortEntry.getValue();
-                Iterator<Map.Entry<String, JsonNode>> classFields = classes.fields();
-                
-                while (classFields.hasNext()) {
-                    Map.Entry<String, JsonNode> classEntry = classFields.next();
+                for (var classEntry : cohortEntry.getValue().entrySet()) {
                     String classCode = classEntry.getKey();
-                    
                     ClassEntity classEntity = classRepository.findByClassCodeAndCohort(classCode, cohort)
                         .orElseGet(() -> {
                             ClassEntity ce = new ClassEntity();
@@ -114,18 +81,19 @@ public class CourseImportService {
                             return classRepository.save(ce);
                         });
 
-                    JsonNode courses = classEntry.getValue();
-                    for (JsonNode courseNode : courses) {
+                    for (CourseCatalog.Entry entry : classEntry.getValue()) {
                         Course course = new Course();
-                        course.setCourseName(courseNode.get("course_name").asText());
-                        course.setSubtopic(courseNode.has("subtopic") ? courseNode.get("subtopic").asText() : null);
-                        course.setTheoryCredits(courseNode.get("theory_credits").asDouble());
-                        course.setPracticalCredits(courseNode.get("practical_credits").asDouble());
-                        course.setTotalCredits(courseNode.get("total_credits").asDouble());
+                        course.setCourseName(entry.courseName());
+                        // null / blank subtopic → NULL
+                        String subtopic = entry.subtopic() == null ? null : entry.subtopic().trim();
+                        course.setSubtopic(subtopic == null || subtopic.isEmpty() ? null : subtopic);
+                        course.setTheoryCredits(entry.theoryCredits());
+                        course.setPracticalCredits(entry.practicalCredits());
+                        course.setTotalCredits(entry.totalCredits());
                         course.setClassEntity(classEntity);
-                        
+
                         courseRepository.save(course);
-                        
+
                         // Index to ElasticSearch
                         indexCourseToElasticsearch(course);
                         count++;
@@ -133,10 +101,6 @@ public class CourseImportService {
                 }
             }
         }
-
-        // Cleanup temp files
-        Files.deleteIfExists(tempInput);
-        Files.deleteIfExists(tempOutput);
 
         return count;
     }
