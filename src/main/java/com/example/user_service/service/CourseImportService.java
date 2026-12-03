@@ -27,7 +27,7 @@ public class CourseImportService {
     private final CohortRepository cohortRepository;
     private final ClassRepository classRepository;
     private final CourseRepository courseRepository;
-    private final RestTemplate restTemplate = new RestTemplate();
+    private final RestTemplate restTemplate;
 
     @Value("${search.service.url}")
     private String searchServiceUrl;
