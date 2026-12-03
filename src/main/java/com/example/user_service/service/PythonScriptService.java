@@ -30,7 +30,11 @@ public class PythonScriptService {
     @Value("${data.processor.url}")
     private String dataProcessorUrl;
 
-    private final RestTemplate restTemplate = new RestTemplate();
+    private final RestTemplate restTemplate;
+
+    public PythonScriptService(RestTemplate restTemplate) {
+        this.restTemplate = restTemplate;
+    }
 
     /**
      * Send the uploaded file to the data-processor service.

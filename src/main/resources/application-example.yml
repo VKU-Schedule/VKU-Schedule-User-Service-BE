@@ -60,6 +60,9 @@ scheduler:
 
 # Logging (optional)
 logging:
+  pattern:
+    # requestId = X-Request-Id do API Gateway gắn (RequestIdFilter đưa vào MDC)
+    level: "%5p [%X{requestId:-}]"
   level:
     root: INFO
     com.example.user_service: DEBUG

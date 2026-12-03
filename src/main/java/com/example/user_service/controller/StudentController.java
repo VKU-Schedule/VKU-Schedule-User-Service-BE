@@ -1,7 +1,9 @@
 package com.example.user_service.controller;
 
+import com.example.user_service.dto.SaveScheduleRequest;
 import com.example.user_service.entity.*;
 import com.example.user_service.repository.*;
+import com.example.user_service.security.CurrentUser;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -70,10 +72,17 @@ public class StudentController {
         return ResponseEntity.ok(schedules);
     }
 
+    // Lịch đã lưu luôn thuộc về sinh viên đang đăng nhập (X-User-Id do gateway gắn từ JWT).
+    // userId trong body / query (FE cũ còn gửi) bị bỏ qua; lịch của người khác trả 404.
+
     @PostMapping("/schedules/save")
-    public ResponseEntity<?> saveSchedule(@RequestBody com.example.user_service.dto.SaveScheduleRequest request) {
+    public ResponseEntity<?> saveSchedule(
+            @RequestHeader(value = CurrentUser.USER_ID_HEADER, required = false) String userIdHeader,
+            @RequestHeader(value = CurrentUser.ROLE_HEADER, required = false) String role,
+            @RequestBody SaveScheduleRequest request) {
+        long userId = CurrentUser.requireStudent(userIdHeader, role);
         try {
-            UserSchedule saved = userScheduleService.saveSchedule(request);
+            UserSchedule saved = userScheduleService.saveSchedule(userId, request);
             return ResponseEntity.ok(saved);
         } catch (Exception e) {
             return ResponseEntity.badRequest().body("Failed to save schedule: " + e.getMessage());
@@ -82,8 +91,10 @@ public class StudentController {
 
     @GetMapping("/schedules/my-schedules")
     public ResponseEntity<List<UserSchedule>> getMySchedules(
-            @RequestParam Long userId,
+            @RequestHeader(value = CurrentUser.USER_ID_HEADER, required = false) String userIdHeader,
+            @RequestHeader(value = CurrentUser.ROLE_HEADER, required = false) String role,
             @RequestParam(required = false) Long semesterId) {
+        long userId = CurrentUser.requireStudent(userIdHeader, role);
         try {
             List<UserSchedule> schedules = userScheduleService.getUserSchedules(userId, semesterId);
             return ResponseEntity.ok(schedules);
@@ -93,22 +104,28 @@ public class StudentController {
     }
 
     @DeleteMapping("/schedules/{scheduleId}")
-    public ResponseEntity<String> deleteSchedule(@PathVariable Long scheduleId) {
-        try {
-            userScheduleService.deleteSchedule(scheduleId);
-            return ResponseEntity.ok("Schedule deleted successfully");
-        } catch (Exception e) {
-            return ResponseEntity.badRequest().body("Failed to delete schedule: " + e.getMessage());
+    public ResponseEntity<String> deleteSchedule(
+            @RequestHeader(value = CurrentUser.USER_ID_HEADER, required = false) String userIdHeader,
+            @RequestHeader(value = CurrentUser.ROLE_HEADER, required = false) String role,
+            @PathVariable Long scheduleId) {
+        long userId = CurrentUser.requireStudent(userIdHeader, role);
+        if (!userScheduleService.deleteSchedule(userId, scheduleId)) {
+            return ResponseEntity.status(404).body("Schedule not found");
         }
+        return ResponseEntity.ok("Schedule deleted successfully");
     }
 
     @PutMapping("/schedules/{scheduleId}")
     public ResponseEntity<?> updateSchedule(
+            @RequestHeader(value = CurrentUser.USER_ID_HEADER, required = false) String userIdHeader,
+            @RequestHeader(value = CurrentUser.ROLE_HEADER, required = false) String role,
             @PathVariable Long scheduleId,
-            @RequestBody com.example.user_service.dto.SaveScheduleRequest request) {
+            @RequestBody SaveScheduleRequest request) {
+        long userId = CurrentUser.requireStudent(userIdHeader, role);
         try {
-            UserSchedule updated = userScheduleService.updateSchedule(scheduleId, request);
-            return ResponseEntity.ok(updated);
+            return userScheduleService.updateSchedule(userId, scheduleId, request)
+                    .<ResponseEntity<?>>map(ResponseEntity::ok)
+                    .orElseGet(() -> ResponseEntity.status(404).body("Schedule not found"));
         } catch (Exception e) {
             return ResponseEntity.badRequest().body("Failed to update schedule: " + e.getMessage());
         }

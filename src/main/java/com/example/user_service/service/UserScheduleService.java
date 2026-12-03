@@ -14,6 +14,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
+import java.util.Optional;
 
 @Service
 @RequiredArgsConstructor
@@ -25,8 +26,8 @@ public class UserScheduleService {
     private final ObjectMapper objectMapper = new ObjectMapper();
 
     @Transactional
-    public UserSchedule saveSchedule(SaveScheduleRequest request) throws JsonProcessingException {
-        User user = userRepository.findById(request.getUserId())
+    public UserSchedule saveSchedule(long userId, SaveScheduleRequest request) throws JsonProcessingException {
+        User user = userRepository.findById(userId)
             .orElseThrow(() -> new RuntimeException("User not found"));
         
         // Get semester info for display purposes only
@@ -59,7 +60,7 @@ public class UserScheduleService {
         );
     }
 
-    public List<UserSchedule> getUserSchedules(Long userId, Long semesterId) {
+    public List<UserSchedule> getUserSchedules(long userId, Long semesterId) {
         User user = userRepository.findById(userId)
             .orElseThrow(() -> new RuntimeException("User not found"));
         
@@ -73,30 +74,41 @@ public class UserScheduleService {
         return userScheduleRepository.findByUser(user);
     }
 
+    /** Xoá lịch nếu nó thuộc về userId; false nếu không có (hoặc là lịch của người khác). */
     @Transactional
-    public void deleteSchedule(Long scheduleId) {
-        userScheduleRepository.deleteById(scheduleId);
+    public boolean deleteSchedule(long userId, Long scheduleId) {
+        return userScheduleRepository.findByIdAndUserId(scheduleId, userId)
+            .map(schedule -> {
+                userScheduleRepository.delete(schedule);
+                return true;
+            })
+            .orElse(false);
     }
 
+    /** Cập nhật lịch nếu nó thuộc về userId; rỗng nếu không có (hoặc là lịch của người khác). */
     @Transactional
-    public UserSchedule updateSchedule(Long scheduleId, SaveScheduleRequest request) throws JsonProcessingException {
-        UserSchedule existingSchedule = userScheduleRepository.findById(scheduleId)
-            .orElseThrow(() -> new RuntimeException("Schedule not found"));
-        
+    public Optional<UserSchedule> updateSchedule(long userId, Long scheduleId, SaveScheduleRequest request)
+            throws JsonProcessingException {
+        Optional<UserSchedule> found = userScheduleRepository.findByIdAndUserId(scheduleId, userId);
+        if (found.isEmpty()) {
+            return found;
+        }
+        UserSchedule existingSchedule = found.get();
+
         // Convert schedules list to JSON string
         String scheduleJson = objectMapper.writeValueAsString(request.getSchedules());
-        
+
         // Convert parsedPrompt Map to JSON string
-        String parsedPromptJson = request.getParsedPrompt() != null 
+        String parsedPromptJson = request.getParsedPrompt() != null
             ? objectMapper.writeValueAsString(request.getParsedPrompt())
             : null;
-        
+
         // Update the schedule data and timestamp
         existingSchedule.setSchedule(scheduleJson);
         existingSchedule.setPrompt(request.getPrompt());
         existingSchedule.setParsedPrompt(parsedPromptJson);
         existingSchedule.setCreatedAt(java.time.LocalDateTime.now()); // Update timestamp
-        
-        return userScheduleRepository.save(existingSchedule);
+
+        return Optional.of(userScheduleRepository.save(existingSchedule));
     }
 }

@@ -1,10 +1,14 @@
 package com.example.user_service.service;
 
+import com.example.user_service.config.RequestIdConfig;
+import com.example.user_service.config.RequestIdFilter;
 import com.example.user_service.entity.Schedule;
 import org.junit.jupiter.api.Test;
+import org.slf4j.MDC;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.client.RestClientTest;
 import org.springframework.boot.web.client.RestTemplateBuilder;
+import org.springframework.context.annotation.Import;
 import org.springframework.http.HttpMethod;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.client.MockRestServiceServer;
@@ -18,6 +22,7 @@ import static org.springframework.test.web.client.response.MockRestResponseCreat
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withSuccess;
 
 @RestClientTest(value = ClassSyncService.class, properties = "scheduler.service.url=http://scheduler:8001/")
+@Import(RequestIdConfig.class)
 class ClassSyncServiceTest {
 
     @Autowired
@@ -58,6 +63,21 @@ class ClassSyncServiceTest {
             .andRespond(withSuccess("{\"imported\": 1, \"collection\": \"ly_courses\"}", MediaType.APPLICATION_JSON));
 
         assertThat(classSyncService.sync(List.of(schedule()))).isEqualTo(1);
+        server.verify();
+    }
+
+    @Test
+    void forwardsGatewayRequestId() {
+        server.expect(requestTo("http://scheduler:8001/internal/classes/import"))
+            .andExpect(header(RequestIdFilter.HEADER, "abc-123"))
+            .andRespond(withSuccess("{\"imported\": 1}", MediaType.APPLICATION_JSON));
+
+        MDC.put(RequestIdFilter.MDC_KEY, "abc-123");
+        try {
+            classSyncService.sync(List.of(schedule()));
+        } finally {
+            MDC.remove(RequestIdFilter.MDC_KEY);
+        }
         server.verify();
     }
 

@@ -10,6 +10,7 @@ import java.util.Map;
 @NoArgsConstructor
 @AllArgsConstructor
 public class SaveScheduleRequest {
+    /** Bỏ qua: chủ của lịch là sinh viên đang đăng nhập (X-User-Id). Giữ để FE cũ gửi lên không lỗi. */
     private Long userId;
     private Long semesterId;
     private List<ScheduleDTO> schedules;
