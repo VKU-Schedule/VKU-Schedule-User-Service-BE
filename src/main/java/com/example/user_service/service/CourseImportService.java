@@ -4,16 +4,20 @@ import com.example.user_service.entity.*;
 import com.example.user_service.importer.CourseCatalog;
 import com.example.user_service.importer.CourseCatalogExcelParser;
 import com.example.user_service.repository.*;
+import com.example.user_service.search.CourseSearchService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.client.RestTemplate;
+import org.springframework.transaction.support.TransactionSynchronization;
+import org.springframework.transaction.support.TransactionSynchronizationManager;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.io.InputStream;
-import java.util.Map;
+import java.util.ArrayList;
+import java.util.List;
 
+@Slf4j
 @Service
 @RequiredArgsConstructor
 public class CourseImportService {
@@ -24,10 +28,7 @@ public class CourseImportService {
     private final CohortRepository cohortRepository;
     private final ClassRepository classRepository;
     private final CourseRepository courseRepository;
-    private final RestTemplate restTemplate;
-
-    @Value("${search.service.url}")
-    private String searchServiceUrl;
+    private final CourseSearchService courseSearchService;
 
     @Transactional
     public int importCourses(MultipartFile file) throws Exception {
@@ -39,9 +40,6 @@ public class CourseImportService {
         // Delete all old data before importing new data
         deleteAllCourseData();
 
-        // Clear Elasticsearch index
-        clearElasticsearchIndex();
-
         String academicYearName = catalog.academicYear();
         AcademicYear academicYear = academicYearRepository.findByYearName(academicYearName)
             .orElseGet(() -> {
@@ -50,7 +48,7 @@ public class CourseImportService {
                 return academicYearRepository.save(ay);
             });
 
-        int count = 0;
+        List<Course> saved = new ArrayList<>();
         for (var semesterEntry : catalog.semesters().entrySet()) {
             String semesterName = semesterEntry.getKey();
             Semester semester = semesterRepository.findBySemesterNameAndAcademicYear(semesterName, academicYear)
@@ -93,16 +91,40 @@ public class CourseImportService {
                         course.setClassEntity(classEntity);
 
                         courseRepository.save(course);
-
-                        // Index to ElasticSearch
-                        indexCourseToElasticsearch(course);
-                        count++;
+                        saved.add(course);
                     }
                 }
             }
         }
 
-        return count;
+        reindexSearchAfterCommit(saved);
+        return saved.size();
+    }
+
+    /**
+     * Nạp lại index Meilisearch sau khi MySQL commit (không giữ transaction mở trong lúc chờ
+     * Meilisearch, và rollback thì index cũ vẫn còn). Meilisearch lỗi chỉ ghi log: import vẫn thành công.
+     */
+    private void reindexSearchAfterCommit(List<Course> courses) {
+        if (TransactionSynchronizationManager.isSynchronizationActive()) {
+            TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
+                @Override
+                public void afterCommit() {
+                    reindexSearch(courses);
+                }
+            });
+        } else {
+            reindexSearch(courses);
+        }
+    }
+
+    private void reindexSearch(List<Course> courses) {
+        try {
+            int indexed = courseSearchService.replaceAll(courses);
+            log.info("Đã index {} môn vào Meilisearch ({} dòng import)", indexed, courses.size());
+        } catch (Exception e) {
+            log.warn("Không cập nhật được index tìm kiếm Meilisearch, dữ liệu MySQL vẫn đã import: {}", e.getMessage());
+        }
     }
 
     private void deleteAllCourseData() {
@@ -112,32 +134,5 @@ public class CourseImportService {
         cohortRepository.deleteAll();
         semesterRepository.deleteAll();
         academicYearRepository.deleteAll();
-    }
-    
-    private void clearElasticsearchIndex() {
-        try {
-            String url = searchServiceUrl + "/api/courses/clear";
-            restTemplate.delete(url);
-        } catch (Exception e) {
-            // Log error but don't fail the import
-            System.err.println("Failed to clear Elasticsearch index: " + e.getMessage());
-        }
-    }
-
-    private void indexCourseToElasticsearch(Course course) {
-        try {
-            String url = searchServiceUrl + "/api/courses/index";
-            
-            // Create DTO with only courseName and subtopic
-            Map<String, String> indexRequest = Map.of(
-                "courseName", course.getCourseName() != null ? course.getCourseName() : "",
-                "subtopic", course.getSubtopic() != null ? course.getSubtopic() : ""
-            );
-            
-            restTemplate.postForEntity(url, indexRequest, String.class);
-        } catch (Exception e) {
-            // Log error but don't fail the import
-            System.err.println("Failed to index course to Elasticsearch: " + e.getMessage());
-        }
     }
 }

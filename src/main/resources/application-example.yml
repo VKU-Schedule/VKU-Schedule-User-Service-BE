@@ -41,10 +41,15 @@ spring:
 server:
   port: 8081
 
-# Search Service URL
-search:
-  service:
-    url: http://localhost:8082
+# Meilisearch (course search, formerly the separate Search Service). In docker compose the env vars
+# MEILI_URL / MEILI_MASTER_KEY map to meili.url / meili.master-key (relaxed binding).
+meili:
+  url: http://localhost:7700   # env MEILI_URL
+  master-key: ""               # env MEILI_MASTER_KEY (sent as "Authorization: Bearer <key>")
+  init:
+    enabled: true              # create index "courses" + searchableAttributes on startup
+    attempts: 10               # retries while Meilisearch is not ready yet
+    retry-delay-ms: 3000
 
 # Scheduling Service URL (VKU-Schedule-SERVER-NSGA2). After a timetable import, User Service
 # posts the rows to {url}/internal/classes/import, which replaces MongoDB ly_courses.
