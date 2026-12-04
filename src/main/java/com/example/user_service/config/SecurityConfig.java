@@ -2,6 +2,7 @@ package com.example.user_service.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
@@ -27,6 +28,8 @@ public class SecurityConfig {
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/api/admin/**", "/api/student/**", "/api/auth/**").permitAll()
                 .requestMatchers("/.well-known/jwks.json").permitAll()
+                // Tìm môn (Meilisearch): chỉ đọc
+                .requestMatchers(HttpMethod.GET, "/api/courses/search", "/api/courses/search/**").permitAll()
                 // Lỗi trong controller trả JSON thay vì 403 rỗng
                 .requestMatchers("/error").permitAll()
                 .anyRequest().denyAll()

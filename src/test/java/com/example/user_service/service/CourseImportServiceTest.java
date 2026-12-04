@@ -11,6 +11,8 @@ import com.example.user_service.repository.ClassRepository;
 import com.example.user_service.repository.CohortRepository;
 import com.example.user_service.repository.CourseRepository;
 import com.example.user_service.repository.SemesterRepository;
+import com.example.user_service.search.CourseSearchService;
+import com.example.user_service.search.MeilisearchException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -18,18 +20,14 @@ import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.mock.web.MockMultipartFile;
-import org.springframework.test.util.ReflectionTestUtils;
-import org.springframework.web.client.RestTemplate;
 
 import java.io.InputStream;
 import java.util.List;
-import java.util.Map;
 import java.util.Optional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
-import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
@@ -40,14 +38,13 @@ class CourseImportServiceTest {
     @Mock private CohortRepository cohortRepository;
     @Mock private ClassRepository classRepository;
     @Mock private CourseRepository courseRepository;
-    @Mock private RestTemplate restTemplate;
+    @Mock private CourseSearchService courseSearchService;
     private CourseImportService service;
 
     @BeforeEach
     void setUp() {
         service = new CourseImportService(new CourseCatalogExcelParser(), academicYearRepository,
-            semesterRepository, cohortRepository, classRepository, courseRepository, restTemplate);
-        ReflectionTestUtils.setField(service, "searchServiceUrl", "http://search");
+            semesterRepository, cohortRepository, classRepository, courseRepository, courseSearchService);
         when(academicYearRepository.findByYearName(anyString())).thenReturn(Optional.empty());
         when(academicYearRepository.save(any())).thenAnswer(inv -> inv.getArgument(0));
         when(semesterRepository.findBySemesterNameAndAcademicYear(anyString(), any())).thenReturn(Optional.empty());
@@ -58,18 +55,22 @@ class CourseImportServiceTest {
         when(classRepository.save(any())).thenAnswer(inv -> inv.getArgument(0));
     }
 
-    @Test
-    void importsTheParsedCatalog() throws Exception {
-        MockMultipartFile file;
+    private MockMultipartFile catalogFile() throws Exception {
         try (InputStream in = getClass().getResourceAsStream("/import/catalog_hk1_26-27.xlsx")) {
-            file = new MockMultipartFile("file", "catalog.xlsx", "application/octet-stream", in);
+            return new MockMultipartFile("file", "catalog.xlsx", "application/octet-stream", in);
         }
+    }
 
-        assertThat(service.importCourses(file)).isEqualTo(1039);
+    @Test
+    @SuppressWarnings("unchecked")
+    void importsTheParsedCatalog() throws Exception {
+        assertThat(service.importCourses(catalogFile())).isEqualTo(1039);
 
         verify(courseRepository).deleteAll();
-        verify(restTemplate).delete("http://search/api/courses/clear");
-        verify(restTemplate, times(1039)).postForEntity(eq("http://search/api/courses/index"), any(Map.class), eq(String.class));
+        // Không có transaction trong unit test → index lại ngay, một lần, với đúng các môn đã lưu
+        ArgumentCaptor<java.util.Collection<Course>> indexed = ArgumentCaptor.forClass(java.util.Collection.class);
+        verify(courseSearchService).replaceAll(indexed.capture());
+        assertThat(indexed.getValue()).hasSize(1039);
 
         ArgumentCaptor<AcademicYear> year = ArgumentCaptor.forClass(AcademicYear.class);
         verify(academicYearRepository).save(year.capture());
@@ -96,5 +97,15 @@ class CourseImportServiceTest {
         });
         assertThat(saved).anyMatch(c -> c.getSubtopic() == null);
         assertThat(saved).anyMatch(c -> c.getSubtopic() != null);
+        assertThat(indexed.getValue()).containsExactlyElementsOf(saved);
+    }
+
+    @Test
+    void meilisearchFailureDoesNotFailTheImport() throws Exception {
+        when(courseSearchService.replaceAll(any())).thenThrow(new MeilisearchException("down"));
+
+        assertThat(service.importCourses(catalogFile())).isEqualTo(1039);
+
+        verify(courseRepository, times(1039)).save(any(Course.class));
     }
 }
