@@ -54,8 +54,6 @@ public class TimetableExcelParser {
     private static final Pattern GDTC = Pattern.compile("GDTC\\s*(\\d+)\\s*(?:\\((.*?)\\))?\\s*(?:-(\\d+))?", PY);
     private static final Pattern MAJOR = Pattern.compile("\\((\\w+)\\)", PY);
     private static final Pattern CLASS_NUMBER = Pattern.compile("\\(([-\\d]+)\\)", PY);
-    private static final Pattern SUBTOPIC = Pattern.compile("_(?!TA)(.+)", PY);
-    private static final Pattern NAME_JUNK = Pattern.compile("\\(.*?\\)|_.*", PY);
     private static final Pattern DAY = Pattern.compile("(Thứ \\w+)", PY);
     private static final Pattern PERIODS = Pattern.compile("Tiết ([\\d,->]+)", PY);
     private static final Pattern ROOM = Pattern.compile("([A-Z])\\.(.+)", PY);
@@ -157,10 +155,8 @@ public class TimetableExcelParser {
 
         String language = className.contains("_TA") ? ENGLISH : VIETNAMESE;
 
-        Matcher sub = SUBTOPIC.matcher(className);
-        String subtopic = sub.find() ? sub.group(1) : "";
-
-        String name = pyStrip(NAME_JUNK.matcher(className).replaceAll(""));
+        String subtopic = CourseNames.subtopic(className);
+        String name = CourseNames.name(className);
         return new ClassName(name, classNumber, language, major, subtopic);
     }
 

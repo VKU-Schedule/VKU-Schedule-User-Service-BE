@@ -198,6 +198,12 @@ public class CourseCatalogExcelParser {
         return value.isEmpty() ? null : value;
     }
 
+    /** Subtopic from "Ghi chú", else from the name ("Đề án 1_Phân tích …" → "Phân tích …"). */
+    static String subtopic(String rawName, String note) {
+        String fromNote = cleanSubtopic(note);
+        return fromNote != null ? fromNote : cleanSubtopic(CourseNames.subtopic(rawName));
+    }
+
     private static boolean isCourseRow(String name, String cls) {
         if (name.isEmpty()) {
             return false;
@@ -220,11 +226,11 @@ public class CourseCatalogExcelParser {
                     continue;
                 }
                 CourseCatalog.Entry entry = new CourseCatalog.Entry(
-                    name,
+                    CourseNames.name(name),
                     safeFloat(get(row, b.colLt())),
                     safeFloat(get(row, b.colTh())),
                     safeFloat(get(row, b.colTotal())),
-                    cleanSubtopic(text(get(row, b.colNote()))));
+                    subtopic(name, text(get(row, b.colNote()))));
                 records.add(new CourseRow(entry, cls));
             }
         }
