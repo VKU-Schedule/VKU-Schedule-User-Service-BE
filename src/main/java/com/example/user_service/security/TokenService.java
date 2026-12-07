@@ -19,6 +19,7 @@ import java.util.UUID;
 /**
  * Phát access token (JWT RS256) sau khi đăng nhập. API Gateway kiểm chữ ký qua JWKS,
  * issuer, audience, hạn dùng và claim {@code role}, rồi gửi {@code X-User-Id} / {@code X-User-Role} xuống service.
+ * Claim {@code scope} (= role) dành cho JWT authorizer của AWS API Gateway (xem {@link OpenIdConfigurationController}).
  */
 @Service
 public class TokenService {
@@ -52,7 +53,10 @@ public class TokenService {
                 .notBeforeTime(Date.from(now))
                 .expirationTime(Date.from(expiresAt))
                 .jwtID(UUID.randomUUID().toString())
-                .claim("role", role);
+                .claim("role", role)
+                // AWS API Gateway (JWT authorizer) so authorization_scopes của route với claim "scope".
+                // Spring gateway local bỏ qua claim này, chỉ đọc "role".
+                .claim("scope", role);
         extraClaims.forEach(claims::claim);
 
         SignedJWT jwt = new SignedJWT(

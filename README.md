@@ -15,7 +15,8 @@ Mọi request đi qua API Gateway: gateway kiểm JWT, phân quyền theo path r
 | `GET /api/courses/search?query=` | Tìm môn trên `courseName`, `subtopic` và bản không dấu (`lap trinh` ra `Lập trình`) |
 | `GET /api/courses/search/by-name?courseName=` | Chỉ tìm trên `courseName` |
 | `GET /api/courses/search/by-subtopic?subtopic=` | Chỉ tìm trên `subtopic` |
-| `/.well-known/jwks.json` | Public key cho gateway (nội bộ) |
+| `/.well-known/jwks.json` | Public key cho gateway (nội bộ với Spring gateway local) |
+| `/.well-known/openid-configuration` | OpenID discovery (`issuer`, `jwks_uri`, RS256) cho JWT authorizer của AWS API Gateway |
 
 Tìm môn trả mảng JSON tối đa 100 phần tử `{id, courseName, subtopic, searchText}`. Chỉ có GET: index
 Meilisearch `courses` được nạp lại trong tiến trình khi admin import danh mục môn (xoá hết rồi thêm theo
@@ -31,10 +32,22 @@ mọi thứ đến từ biến môi trường:
 |---|---|---|
 | `SPRING_DATASOURCE_*` | `spring.datasource.*` | |
 | `JWT_PRIVATE_KEY` | | tự sinh lúc khởi động khi để trống |
+| `JWT_ISSUER` | | `vku-user-service` (claim `iss`, và `issuer` trong discovery). Trên AWS: `https://scheduler-api.graduation.io.vn` (URL công khai) |
+| `JWT_AUDIENCE` | | `vku-smart-scheduler` |
+| `JWT_TTL` | | `PT8H` |
+| `JWT_JWKS_URI` | | `${JWT_ISSUER}/.well-known/jwks.json` (giá trị `jwks_uri` trong discovery) |
 | `SCHEDULER_SERVICE_URL` | `scheduler.service.url` | trống = bỏ qua đồng bộ lớp sang Scheduling Service |
 | `MEILI_URL` | `meili.url` | `http://localhost:7700` |
 | `MEILI_MASTER_KEY` | `meili.master-key` | trống (gửi `Authorization: Bearer <key>` khi có) |
 | `MEILI_INIT_ENABLED` | `meili.init.enabled` | `true`: tạo index `courses` + searchableAttributes lúc khởi động, thử lại khi Meilisearch chưa sẵn sàng |
+
+## JWT trên AWS (API Gateway HTTP API + JWT authorizer)
+
+Token mang `iss`, `aud`, `sub`, `role`, `scope` (= `role`: `ADMIN` / `STUDENT`), `email` (sinh viên).
+Authorizer của AWS đọc `{JWT_ISSUER}/.well-known/openid-configuration` (API mở công khai route này và chuyển
+xuống User Service) để lấy `jwks_uri`, rồi kiểm role theo route bằng `authorization_scopes` so với claim
+`scope`. Vì vậy trên AWS đặt `JWT_ISSUER=https://scheduler-api.graduation.io.vn` (đúng issuer của authorizer,
+audience `vku-smart-scheduler`). Spring gateway local bỏ qua `scope` và giữ issuer mặc định.
 
 ## Chạy và test
 
