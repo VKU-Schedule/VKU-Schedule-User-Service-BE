@@ -30,6 +30,8 @@ class TokenServiceTest {
         assertThat(jwt.getJWTClaimsSet().getIssuer()).isEqualTo("vku-user-service");
         assertThat(jwt.getJWTClaimsSet().getAudience()).containsExactly("vku-smart-scheduler");
         assertThat(jwt.getJWTClaimsSet().getStringClaim("role")).isEqualTo("STUDENT");
+        assertThat(jwt.getJWTClaimsSet().getStringClaim("scope")).isEqualTo("STUDENT");
+        assertThat(jwt.getJWTClaimsSet().getStringClaim("email")).isEqualTo("a@vku.udn.vn");
         assertThat(jwt.getJWTClaimsSet().getExpirationTime().toInstant()).isEqualTo(issued.expiresAt().truncatedTo(java.time.temporal.ChronoUnit.SECONDS));
     }
 

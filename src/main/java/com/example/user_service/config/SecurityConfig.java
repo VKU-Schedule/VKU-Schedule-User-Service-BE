@@ -27,7 +27,7 @@ public class SecurityConfig {
             .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/api/admin/**", "/api/student/**", "/api/auth/**").permitAll()
-                .requestMatchers("/.well-known/jwks.json").permitAll()
+                .requestMatchers("/.well-known/jwks.json", "/.well-known/openid-configuration").permitAll()
                 // Tìm môn (Meilisearch): chỉ đọc
                 .requestMatchers(HttpMethod.GET, "/api/courses/search", "/api/courses/search/**").permitAll()
                 // Lỗi trong controller trả JSON thay vì 403 rỗng

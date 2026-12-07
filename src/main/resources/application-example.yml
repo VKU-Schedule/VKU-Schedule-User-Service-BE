@@ -58,6 +58,14 @@ scheduler:
   service:
     url: http://localhost:8001
 
+# JWT (env vars, no Spring property names). Defaults suit the local Spring gateway.
+# On AWS (API Gateway JWT authorizer) JWT_ISSUER must be the public API URL, because the authorizer
+# fetches {issuer}/.well-known/openid-configuration:
+#   JWT_ISSUER=https://scheduler-api.graduation.io.vn
+#   JWT_AUDIENCE=vku-smart-scheduler
+#   JWT_JWKS_URI=                # optional, default ${JWT_ISSUER}/.well-known/jwks.json
+# Tokens carry "scope" = role (ADMIN / STUDENT) for the authorizer's authorization_scopes.
+
 # Logging (optional)
 logging:
   pattern:
