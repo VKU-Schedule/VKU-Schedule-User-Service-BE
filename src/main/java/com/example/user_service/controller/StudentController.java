@@ -21,6 +21,7 @@ public class StudentController {
     private final CourseRepository courseRepository;
     private final ScheduleRepository scheduleRepository;
     private final com.example.user_service.service.UserScheduleService userScheduleService;
+    private final com.example.user_service.service.ReviewTargetService reviewTargetService;
 
     @GetMapping("/academic-years")
     public ResponseEntity<List<AcademicYear>> getAcademicYears() {
@@ -70,6 +71,12 @@ public class StudentController {
         }
         
         return ResponseEntity.ok(schedules);
+    }
+
+    // Môn học + giảng viên trong thời khoá biểu, để sinh viên chọn khi viết đánh giá
+    @GetMapping("/review-targets")
+    public ResponseEntity<List<com.example.user_service.dto.ReviewTarget>> getReviewTargets() {
+        return ResponseEntity.ok(reviewTargetService.getReviewTargets());
     }
 
     // Lịch đã lưu luôn thuộc về sinh viên đang đăng nhập (X-User-Id do gateway gắn từ JWT).

@@ -3,6 +3,7 @@ package com.example.user_service.controller;
 import com.example.user_service.config.SecurityConfig;
 import com.example.user_service.repository.*;
 import com.example.user_service.security.CurrentUser;
+import com.example.user_service.service.ReviewTargetService;
 import com.example.user_service.service.UserScheduleService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -22,11 +23,12 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /** Lịch đã lưu chỉ thuộc về sinh viên trong X-User-Id (gateway gắn từ JWT), không theo userId client gửi. */
 @WebMvcTest(StudentController.class)
-@Import(SecurityConfig.class)
+@Import({SecurityConfig.class, ReviewTargetService.class})
 class StudentControllerTest {
 
     @Autowired
@@ -84,5 +86,40 @@ class StudentControllerTest {
                 .andExpect(status().isOk());
 
         verify(userScheduleService).saveSchedule(eq(7L), any());
+    }
+
+    @Test
+    void reviewTargetsGroupByCourseDropBlankInstructorsAndSort() throws Exception {
+        when(scheduleRepository.findDistinctCourseNameAndInstructor()).thenReturn(List.of(
+                new Object[]{"Lập trình Java", "Trần Văn B"},
+                new Object[]{"Cơ sở dữ liệu", "Nguyễn Văn A"},
+                new Object[]{"Lập trình Java", " Nguyễn Thị C "},
+                new Object[]{"Lập trình Java", "Nguyễn Thị C"},
+                new Object[]{"Lập trình Java", "   "},
+                new Object[]{"Anh văn 1", null},
+                new Object[]{"  ", "Ai đó"},
+                new Object[]{null, "Ai đó"},
+                new Object[]{"Đồ án cơ sở", "Lê Văn D"},
+                new Object[]{"Cơ sở dữ liệu ", ""}));
+
+        mvc.perform(get("/api/student/review-targets")
+                        .header(CurrentUser.USER_ID_HEADER, "7").header(CurrentUser.ROLE_HEADER, "STUDENT"))
+                .andExpect(status().isOk())
+                .andExpect(content().json("""
+                        [
+                          {"courseName": "Anh văn 1", "instructors": []},
+                          {"courseName": "Cơ sở dữ liệu", "instructors": ["Nguyễn Văn A"]},
+                          {"courseName": "Đồ án cơ sở", "instructors": ["Lê Văn D"]},
+                          {"courseName": "Lập trình Java", "instructors": ["Nguyễn Thị C", "Trần Văn B"]}
+                        ]""", org.springframework.test.json.JsonCompareMode.STRICT));
+    }
+
+    @Test
+    void reviewTargetsEmptyWhenNoTimetable() throws Exception {
+        when(scheduleRepository.findDistinctCourseNameAndInstructor()).thenReturn(List.of());
+
+        mvc.perform(get("/api/student/review-targets"))
+                .andExpect(status().isOk())
+                .andExpect(content().json("[]"));
     }
 }
