@@ -77,7 +77,7 @@ class CourseImportServiceTest {
         assertThat(year.getValue().getYearName()).isEqualTo("2026-2027");
         ArgumentCaptor<Semester> semester = ArgumentCaptor.forClass(Semester.class);
         verify(semesterRepository).save(semester.capture());
-        assertThat(semester.getValue().getSemesterName()).isEqualTo("semester_1");
+        assertThat(semester.getValue().getSemesterName()).isEqualTo("Học kỳ 1");
         ArgumentCaptor<Cohort> cohorts = ArgumentCaptor.forClass(Cohort.class);
         verify(cohortRepository, times(5)).save(cohorts.capture());
         assertThat(cohorts.getAllValues()).extracting(Cohort::getCohortCode).containsExactly("22", "23", "24", "25", "26");

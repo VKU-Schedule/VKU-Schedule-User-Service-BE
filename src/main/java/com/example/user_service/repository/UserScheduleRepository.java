@@ -9,7 +9,7 @@ import java.util.Optional;
 
 @Repository
 public interface UserScheduleRepository extends JpaRepository<UserSchedule, Long> {
-    List<UserSchedule> findByUserAndSemesterName(User user, String semesterName);
+    List<UserSchedule> findByUserAndSemesterNameIn(User user, java.util.Collection<String> semesterNames);
     List<UserSchedule> findByUser(User user);
     Optional<UserSchedule> findByIdAndUserId(Long id, Long userId);
 }
