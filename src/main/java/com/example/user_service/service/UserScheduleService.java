@@ -5,6 +5,7 @@ import com.example.user_service.dto.ScheduleDTO;
 import com.example.user_service.entity.Semester;
 import com.example.user_service.entity.User;
 import com.example.user_service.entity.UserSchedule;
+import com.example.user_service.importer.SemesterNames;
 import com.example.user_service.repository.SemesterRepository;
 import com.example.user_service.repository.UserRepository;
 import com.example.user_service.repository.UserScheduleRepository;
@@ -68,7 +69,13 @@ public class UserScheduleService {
             // Get semester info to filter by name
             Semester semester = semesterRepository.findById(semesterId)
                 .orElseThrow(() -> new RuntimeException("Semester not found"));
-            return userScheduleRepository.findByUserAndSemesterName(user, semester.getSemesterName());
+            // Lịch lưu trước bản sửa tên học kỳ còn khoá cũ semester_N trong DB
+            List<String> names = new java.util.ArrayList<>(List.of(semester.getSemesterName()));
+            String legacy = SemesterNames.legacyKey(semester.getSemesterName());
+            if (legacy != null) {
+                names.add(legacy);
+            }
+            return userScheduleRepository.findByUserAndSemesterNameIn(user, names);
         }
         
         return userScheduleRepository.findByUser(user);

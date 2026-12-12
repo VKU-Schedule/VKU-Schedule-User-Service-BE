@@ -3,6 +3,7 @@ package com.example.user_service.service;
 import com.example.user_service.entity.*;
 import com.example.user_service.importer.CourseCatalog;
 import com.example.user_service.importer.CourseCatalogExcelParser;
+import com.example.user_service.importer.SemesterNames;
 import com.example.user_service.repository.*;
 import com.example.user_service.search.CourseSearchService;
 import lombok.RequiredArgsConstructor;
@@ -50,7 +51,7 @@ public class CourseImportService {
 
         List<Course> saved = new ArrayList<>();
         for (var semesterEntry : catalog.semesters().entrySet()) {
-            String semesterName = semesterEntry.getKey();
+            String semesterName = SemesterNames.displayName(semesterEntry.getKey());
             Semester semester = semesterRepository.findBySemesterNameAndAcademicYear(semesterName, academicYear)
                 .orElseGet(() -> {
                     Semester s = new Semester();

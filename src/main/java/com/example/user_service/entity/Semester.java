@@ -16,6 +16,7 @@ public class Semester {
     private Long id;
 
     @Column(name = "semester_name", nullable = false)
+    @Convert(converter = SemesterNameConverter.class)
     private String semesterName;
 
     @ManyToOne

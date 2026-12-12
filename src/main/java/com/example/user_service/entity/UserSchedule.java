@@ -21,6 +21,7 @@ public class UserSchedule {
     private User user;
 
     @Column(name = "semester_name", nullable = false)
+    @Convert(converter = SemesterNameConverter.class)
     private String semesterName;
     
     @Column(name = "academic_year")
