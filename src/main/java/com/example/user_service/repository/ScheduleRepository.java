@@ -24,6 +24,10 @@ public interface ScheduleRepository extends JpaRepository<Schedule, Long> {
         @org.springframework.data.repository.query.Param("courseName") String courseName
     );
     
+    // Các cặp (môn, giảng viên) khác nhau, cho danh sách chọn khi viết đánh giá
+    @Query("SELECT DISTINCT s.courseName, s.instructor FROM Schedule s")
+    List<Object[]> findDistinctCourseNameAndInstructor();
+
     @Query("SELECT COUNT(DISTINCT s.courseName) FROM Schedule s")
     long countDistinctCourseName();
 }
